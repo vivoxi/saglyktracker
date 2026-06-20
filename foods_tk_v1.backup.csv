@@ -1,0 +1,321 @@
+id,name_tk,name_ru,category_tk,portion_tk,portion_ru,grams,kcal,carb_g,protein_g,fat_g,source_note,serving_measure,kcal_from_macros,kcal_delta,kcal_per_100,carb_per_100,protein_per_100,fat_per_100,source_type,confidence,needs_local_verification,review_flags,review_note
+1,Palaw,Плов,Milli tagamlar,1 tabak,1 порция,300,600,70,18,28,estimate – verify portion locally,g,604,-4,200.0,23.3,6.0,9.3,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,Local recipe strongly changes oil/rice ratio; verify 300 g plate by weighing 5–10 home portions.
+2,Dograma,Дограма,Milli tagamlar,1 käse,1 порция,350,450,45,25,18,estimate – verify portion locally,g,442,8,128.6,12.9,7.1,5.1,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,Dograma is very recipe-dependent: bread/meat/broth ratio changes kcal a lot.
+3,Çekdirme,Чекдирме,Milli tagamlar,1 tabak,1 порция,300,400,35,24,18,estimate – verify portion locally,g,398,2,133.3,11.7,8.0,6.0,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,Recipe-estimate; verify oil/meat/rice ratio locally.
+4,Naryn,Нарын,Milli tagamlar,1 tabak,1 порция,300,350,38,22,12,estimate – verify portion locally,g,348,2,116.7,12.7,7.3,4.0,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,Recipe-estimate; noodle/meat/fat ratio varies.
+5,Gowurma (et),Говурма / жареное мясо,Milli tagamlar,1 bölek,1 порция,100,300,1,25,22,estimate – preserved fried meat,g,302,-2,300.0,1.0,25.0,22.0,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected;duplicate_candidate,"Potential duplicate with row 75; keep if this means preserved fried meat, otherwise merge."
+6,Şüle,Шуле,Milli tagamlar,1 käse,1 тарелка,300,350,45,16,12,estimate – rice & meat porridge,g,352,-2,116.7,15.0,5.3,4.0,recipe_estimate,low,yes,local_recipe_verify,
+7,Mastawa,Мастава,Milli tagamlar,1 käse,1 порция,300,230,35,10,6,estimate – rice soup,g,234,-4,76.7,11.7,3.3,2.0,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+8,Ýarma,Ярма,Milli tagamlar,1 käse,1 порция,250,280,50,9,5,estimate – wheat groat porridge,g,281,-1,112.0,20.0,3.6,2.0,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+9,Unaş,Унаш,Çorbalar,1 käse,1 порция,300,230,35,11,6,estimate – noodle/bean soup,g,238,-8,76.7,11.7,3.7,2.0,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+10,Şorpa (et çorbasy),Шурпа,Çorbalar,1 käse,1 порция,300,250,15,18,13,estimate – meat soup,g,249,1,83.3,5.0,6.0,4.3,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+11,Mäş çorba,Машевый суп,Çorbalar,1 käse,1 порция,300,240,33,13,6,estimate – mung-bean soup,g,238,2,80.0,11.0,4.3,2.0,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+12,Towuk çorba,Куриный суп,Çorbalar,1 käse,1 порция,300,180,14,15,7,estimate – chicken soup,g,179,1,60.0,4.7,5.0,2.3,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+13,Çörek (tamdyr),Чурек (тамдыр),Hamyr işler,1 bölek,1 кусок,80,210,42,7,2,estimate – tandyr flatbread,g,214,-4,262.5,52.5,8.8,2.5,recipe_estimate,medium,no,ok,Tandyr bread weight varies; app should allow custom grams.
+14,Gara çörek,Хлеб ржаной,Hamyr işler,1 bölek,1 кусок,40,100,20,3,1,standard composition,g,101,-1,250.0,50.0,7.5,2.5,standard_reference,high,no,ok,
+15,Işlekli,Ишлекли,Hamyr işler,1 bölek,1 кусок,150,430,35,16,26,estimate – baked meat pastry,g,438,-8,286.7,23.3,10.7,17.3,recipe_estimate,medium,no,ok,
+16,Gutap (gökli),Гутап (с зеленью),Hamyr işler,1 sany,1 шт,100,250,28,6,13,estimate – fried stuffed flatbread,g,253,-3,250.0,28.0,6.0,13.0,recipe_estimate,medium,no,ok,
+17,Manty,Манты,Hamyr işler,1 sany,1 шт,90,180,18,9,8,estimate – per dumpling,g,180,0,200.0,20.0,10.0,8.9,recipe_estimate,medium,no,ok,Per-piece manty is good UX; also add common serving 4 pieces as app shortcut.
+18,Somsa,Самса,Hamyr işler,1 sany,1 шт,120,330,30,12,18,estimate – baked meat pastry,g,330,0,275.0,25.0,10.0,15.0,recipe_estimate,medium,no,ok,
+19,Fitçi,Фитчи,Hamyr işler,1 sany,1 шт,150,400,33,15,23,estimate – meat pie,g,399,1,266.7,22.0,10.0,15.3,recipe_estimate,medium,no,ok,
+20,Börek (etli),Борек (с мясом),Hamyr işler,1 sany,1 шт,120,300,28,12,16,estimate,g,304,-4,250.0,23.3,10.0,13.3,recipe_estimate,medium,no,ok,
+21,Pişme,Пишме,Hamyr işler,1 bölek,1 шт,30,120,14,2,6,estimate – fried dough,g,118,2,400.0,46.7,6.7,20.0,recipe_estimate,medium,no,ok,
+22,Süýt (doly ýagly),Молоко (цельное),Süýt önümleri,1 bardak,1 стакан,250,150,12,8,8,standard composition,ml,152,-2,60.0,4.8,3.2,3.2,standard_reference,high,no,ok,
+23,Gatyk,Гатык,Süýt önümleri,1 käse,1 чашка,200,120,9,7,7,estimate – yogurt/kefir,g,127,-7,60.0,4.5,3.5,3.5,recipe_estimate,medium,no,ok,
+24,Suzme,Сюзьме,Süýt önümleri,1 çemçe,1 ложка,50,85,3,5,6,estimate – strained yogurt,g,86,-1,170.0,6.0,10.0,12.0,recipe_estimate,medium,no,ok,
+25,Çal,Чал,Süýt önümleri,1 bardak,1 стакан,250,110,12,7,4,estimate – fermented camel milk,ml,112,-2,44.0,4.8,2.8,1.6,recipe_estimate,medium,no,ok,
+26,Gaýmak,Каймак,Süýt önümleri,1 çemçe,1 ложка,30,100,1,1,10,estimate – clotted cream,g,98,2,333.3,3.3,3.3,33.3,recipe_estimate,medium,no,ok,
+27,Mesge (sary ýag),Сливочное масло,Süýt önümleri,1 çemçe,1 ложка,15,110,0,0,12,standard composition,g,108,2,733.3,0.0,0.0,80.0,standard_reference,high,no,ok,
+28,Peýnir,Сыр,Süýt önümleri,1 bölek,1 кусок,40,130,1,9,10,standard composition,g,130,0,325.0,2.5,22.5,25.0,standard_reference,high,no,ok,
+29,Gurt (guradylan),Курт,Süýt önümleri,1 sany,1 шт,20,70,3,6,4,estimate – dried curd,g,72,-2,350.0,15.0,30.0,20.0,recipe_estimate,medium,no,ok,
+30,Ýumurtga,Яйцо,Ýumurtga önümleri,1 sany,1 шт,55,80,1,7,5,standard composition,g,77,3,145.5,1.8,12.7,9.1,standard_reference,high,no,text_or_category_corrected,Moved from dairy to egg category.
+31,Gara çaý (şekersiz),Чёрный чай (без сахара),Içgiler,1 bardak,1 стакан,200,2,0,0,0,standard composition,ml,0,2,1.0,0.0,0.0,0.0,standard_reference,high,no,ok,
+32,Gök çaý,Зелёный чай,Içgiler,1 bardak,1 стакан,200,2,0,0,0,standard composition,ml,0,2,1.0,0.0,0.0,0.0,standard_reference,high,no,ok,
+33,Çaý süýt bilen,Чай с молоком,Içgiler,1 bardak,1 стакан,200,60,6,3,3,estimate,ml,63,-3,30.0,3.0,1.5,1.5,recipe_estimate,medium,no,ok,
+34,Kofe (gara),Кофе (чёрный),Içgiler,1 bardak,1 чашка,150,5,1,0,0,standard composition,ml,4,1,3.3,0.7,0.0,0.0,standard_reference,high,no,ok,
+35,Miwe şiresi,Сок,Içgiler,1 bardak,1 стакан,200,90,22,0,0,estimate – fruit juice,ml,88,2,45.0,11.0,0.0,0.0,recipe_estimate,medium,no,ok,
+36,Gawun,Дыня,Miweler,1 bölek,1 кусок,200,70,17,1,0,standard composition,g,72,-2,35.0,8.5,0.5,0.0,standard_reference,high,no,ok,
+37,Garpyz,Арбуз,Miweler,1 bölek,1 кусок,200,60,15,1,0,standard composition,g,64,-4,30.0,7.5,0.5,0.0,standard_reference,high,no,ok,
+38,Üzüm,Виноград,Miweler,1 käse,1 чашка,150,105,27,1,0,standard composition,g,112,-7,70.0,18.0,0.7,0.0,standard_reference,high,no,ok,
+39,Alma,Яблоко,Miweler,1 sany,1 шт,180,95,25,0,0,standard composition,g,100,-5,52.8,13.9,0.0,0.0,standard_reference,high,no,ok,
+40,Nar,Гранат,Miweler,1 sany,1 шт,150,125,30,2,1,standard composition,g,137,-12,83.3,20.0,1.3,0.7,standard_reference,high,no,ok,
+41,Erik,Абрикос,Miweler,1 sany,1 шт,35,17,4,0,0,standard composition,g,16,1,48.6,11.4,0.0,0.0,standard_reference,high,no,ok,
+42,Kişde (guradylan erik),Курага,Miweler,1 sany,1 шт,10,24,6,0,0,standard composition,g,24,0,240.0,60.0,0.0,0.0,standard_reference,high,yes,text_or_category_corrected;name_verify,"Original name_ru was Курага, which is dried apricot; renamed Turkmen side accordingly. If you meant date/persimmon, split into separate foods."
+43,Injir,Инжир,Miweler,1 sany,1 шт,50,37,9,0,0,standard composition,g,36,1,74.0,18.0,0.0,0.0,standard_reference,high,no,ok,
+44,Pomidor,Помидор,Gök-bakja,1 sany,1 шт,120,22,5,1,0,standard composition,g,24,-2,18.3,4.2,0.8,0.0,standard_reference,high,no,ok,
+45,Hyýar,Огурец,Gök-bakja,1 sany,1 шт,100,15,3,1,0,standard composition,g,16,-1,15.0,3.0,1.0,0.0,standard_reference,high,no,ok,
+46,Sogan,Лук,Gök-bakja,1 sany,1 шт,110,44,10,1,0,standard composition,g,44,0,40.0,9.1,0.9,0.0,standard_reference,high,no,ok,
+47,Käşir,Морковь,Gök-bakja,1 sany,1 шт,60,25,6,1,0,standard composition,g,28,-3,41.7,10.0,1.7,0.0,standard_reference,high,no,ok,
+48,Kartoşka (gaýnan),Картофель варёный,Gök-bakja,1 sany,1 шт,130,110,25,3,0,standard composition,g,112,-2,84.6,19.2,2.3,0.0,standard_reference,high,no,ok,
+49,Tüwi (bişen),Рис варёный,Esasy önümler,1 käse,1 чашка,180,230,50,4,1,standard composition,g,225,5,127.8,27.8,2.2,0.6,standard_reference,high,no,ok,
+50,Makaron (bişen),Макароны варёные,Esasy önümler,1 käse,1 чашка,180,250,50,8,2,standard composition,g,250,0,138.9,27.8,4.4,1.1,standard_reference,high,no,ok,
+51,Greçka (bişen),Гречка варёная,Esasy önümler,1 käse,1 чашка,160,150,30,6,2,standard composition,g,162,-12,93.8,18.8,3.8,1.2,standard_reference,high,no,ok,
+52,Mäş (bişen),Маш варёный,Esasy önümler,1 käse,1 чашка,160,170,28,12,1,standard composition,g,169,1,106.2,17.5,7.5,0.6,standard_reference,high,no,ok,
+53,Un (bugdaý),Мука пшеничная,Esasy önümler,1 käse,1 чашка,120,440,92,12,1,çig/dry – standard composition,g,425,15,366.7,76.7,10.0,0.8,dry_raw_reference,medium,no,ok,
+54,Ösümlik ýagy,Растительное масло,Esasy önümler,1 çemçe,1 ложка,15,130,0,0,15,standard composition,g,135,-5,866.7,0.0,0.0,100.0,standard_reference,high,no,ok,Oil kcal may be closer to 120 kcal per 13.5 g tablespoon; 15 g = 135 kcal. Current 130 is acceptable.
+55,Towuk eti (bişen),Курица варёная,Et önümleri,1 bölek,1 порция,100,165,0,31,4,standard composition,g,160,5,165.0,0.0,31.0,4.0,standard_reference,high,no,ok,
+56,Sygyr eti (gaýnan),Говядина варёная,Et önümleri,1 bölek,1 порция,100,250,0,26,16,standard composition,g,248,2,250.0,0.0,26.0,16.0,standard_reference,high,no,ok,
+57,Goýun eti,Баранина,Et önümleri,1 bölek,1 порция,100,290,0,25,21,standard composition,g,289,1,290.0,0.0,25.0,21.0,standard_reference,high,no,ok,
+58,Balyk,Рыба,Et önümleri,1 bölek,1 порция,100,150,0,22,6,estimate – varies by species,g,142,8,150.0,0.0,22.0,6.0,recipe_estimate,medium,no,ok,Fish varies by species; keep as generic low-confidence row.
+59,Şeker,Сахар,Süýjülik,1 çemçe,1 ложка,8,32,8,0,0,standard composition,g,32,0,400.0,100.0,0.0,0.0,standard_reference,high,no,ok,
+60,Bal,Мёд,Süýjülik,1 çemçe,1 ложка,20,60,16,0,0,standard composition,g,64,-4,300.0,80.0,0.0,0.0,standard_reference,high,no,ok,
+61,Süýji (konfet),Конфета,Süýjülik,1 sany,1 шт,12,55,9,0,2,estimate,g,54,1,458.3,75.0,0.0,16.7,recipe_estimate,medium,no,ok,
+62,Halwa,Халва,Süýjülik,1 bölek,1 кусок,30,160,16,3,10,standard composition,g,166,-6,533.3,53.3,10.0,33.3,standard_reference,high,no,ok,
+63,Mürepbe (jem),Варенье,Süýjülik,1 çemçe,1 ложка,20,50,13,0,0,estimate,g,52,-2,250.0,65.0,0.0,0.0,recipe_estimate,medium,no,ok,
+64,Bugdaý çörek (zawod),Хлеб пшеничный (заводской),Hamyr işler,1 bölek,1 кусок,35,90,17,3,1,standard composition,g,89,1,257.1,48.6,8.6,2.9,standard_reference,high,no,ok,
+65,Pomidorly ýumurtga,Яичница с помидором,Milli tagamlar,1 käse,1 порция,200,220,8,12,15,estimate,g,215,5,110.0,4.0,6.0,7.5,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+66,Çorba (gök önümli),Овощной суп,Çorbalar,1 käse,1 порция,300,120,16,4,4,estimate – vegetable soup,g,116,4,40.0,5.3,1.3,1.3,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+67,Tamdyrlama (et),Тандырлама,Milli tagamlar,1 bölek,1 порция,150,380,0,30,28,estimate – tandoor-roasted meat,g,372,8,253.3,0.0,20.0,18.7,recipe_estimate,low,yes,local_recipe_verify,Roasted meat fat depends heavily on cut; mark low confidence.
+68,Kelle-paça,Кялле-пача,Milli tagamlar,1 käse,1 порция,350,300,5,28,18,estimate – head & trotters,g,294,6,85.7,1.4,8.0,5.1,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+69,Süýtli şüle,Молочная рисовая каша,Milli tagamlar,1 käse,1 порция,250,220,35,8,6,estimate – milk rice porridge,g,226,-6,88.0,14.0,3.2,2.4,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+70,Etli kartoşka (gowurma),Жаркое (мясо с картошкой),Milli tagamlar,1 tabak,1 порция,300,420,35,22,22,estimate,g,426,-6,140.0,11.7,7.3,7.3,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,Corrected qowurma -> gowurma; Turkmen Latin normally uses g here.
+71,Towukly palaw,Плов с курицей,Milli tagamlar,1 tabak,1 порция,300,520,70,22,18,estimate,g,530,-10,173.3,23.3,7.3,6.0,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+72,Şitara çorba,Шитара,Çorbalar,1 käse,1 порция,300,210,30,9,6,estimate – dough-bit soup,g,210,0,70.0,10.0,3.0,2.0,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected;name_verify,Name should be verified locally; corrected to shorter Şitara çorba but keep review flag.
+73,Gatykly çorba,Суп с гатыком,Çorbalar,1 käse,1 порция,300,180,18,8,9,estimate,g,185,-5,60.0,6.0,2.7,3.0,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+74,Mäşaba (mäşhurda),Машхурда,Çorbalar,1 käse,1 порция,300,250,35,14,6,estimate,g,250,0,83.3,11.7,4.7,2.0,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+75,Et gowurma (sogan bilen),Жареное мясо с луком,Et önümleri,1 bölek,1 порция,120,330,4,24,24,estimate,g,328,2,275.0,3.3,20.0,20.0,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected;duplicate_candidate,Corrected qowurma -> gowurma; possible duplicate with row 5.
+76,Jiz-byz,Жиз-быз,Milli tagamlar,1 tabak,1 порция,250,360,18,20,24,estimate,g,368,-8,144.0,7.2,8.0,9.6,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+77,Garyn,Требуха,Milli tagamlar,1 käse,1 порция,200,220,2,24,13,estimate,g,221,-1,110.0,1.0,12.0,6.5,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,"Removed confusing “işek”; Требуха means tripe/stomach, not donkey."
+78,Çapady,Чапады,Hamyr işler,1 sany,1 шт,60,170,33,5,2,estimate – flatbread,g,170,0,283.3,55.0,8.3,3.3,recipe_estimate,medium,no,ok,
+79,Külçe,Кульче,Hamyr işler,1 sany,1 шт,70,250,35,5,10,estimate,g,250,0,357.1,50.0,7.1,14.3,recipe_estimate,medium,no,ok,
+80,Pankek (blin),Блины,Hamyr işler,1 sany,1 шт,50,110,15,3,4,estimate,g,108,2,220.0,30.0,6.0,8.0,recipe_estimate,medium,no,ok,
+81,Gatlama,Катлама,Hamyr işler,1 sany,1 шт,80,270,32,5,14,estimate – layered fried bread,g,274,-4,337.5,40.0,6.2,17.5,recipe_estimate,medium,no,ok,
+82,Kartoşkaly piroşki,Пирожок с картошкой,Hamyr işler,1 sany,1 шт,90,230,30,5,10,estimate,g,230,0,255.6,33.3,5.6,11.1,recipe_estimate,medium,no,ok,
+83,Etli piroşki,Пирожок с мясом,Hamyr işler,1 sany,1 шт,90,260,28,9,13,estimate,g,265,-5,288.9,31.1,10.0,14.4,recipe_estimate,medium,no,ok,
+84,Hyçyn,Хычин,Hamyr işler,1 sany,1 шт,120,320,35,10,16,estimate,g,324,-4,266.7,29.2,8.3,13.3,recipe_estimate,medium,no,ok,
+85,Çörek (öý bugdaý),Домашний хлеб,Hamyr işler,1 bölek,1 кусок,70,185,37,6,2,estimate,g,190,-5,264.3,52.9,8.6,2.9,recipe_estimate,medium,no,ok,
+86,Lawaş,Лаваш,Hamyr işler,1 bölek,1 кусок,40,110,22,4,1,standard composition,g,113,-3,275.0,55.0,10.0,2.5,standard_reference,high,no,ok,
+87,Köke (peçenýe),Печенье,Süýjülik,1 sany,1 шт,15,70,10,1,3,standard composition,g,71,-1,466.7,66.7,6.7,20.0,standard_reference,high,no,ok,
+88,Tort (bölek),Торт (кусок),Süýjülik,1 bölek,1 кусок,100,350,45,5,17,estimate,g,353,-3,350.0,45.0,5.0,17.0,recipe_estimate,medium,no,ok,
+89,Keks,Кекс,Süýjülik,1 bölek,1 кусок,60,230,30,4,11,estimate,g,235,-5,383.3,50.0,6.7,18.3,recipe_estimate,medium,no,ok,
+90,Borş,Борщ,Çorbalar,1 käse,1 порция,300,180,18,8,9,standard composition,g,185,-5,60.0,6.0,2.7,3.0,standard_reference,low,yes,local_recipe_verify;text_or_category_corrected,
+91,Solýanka,Солянка,Çorbalar,1 käse,1 порция,300,230,12,16,13,estimate,g,229,1,76.7,4.0,5.3,4.3,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+92,Rassolnik,Рассольник,Çorbalar,1 käse,1 порция,300,160,18,8,6,estimate,g,158,2,53.3,6.0,2.7,2.0,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+93,Greçka çorba,Гречневый суп,Çorbalar,1 käse,1 порция,300,150,20,8,4,estimate,g,148,2,50.0,6.7,2.7,1.3,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+94,Wermişel çorba,Суп-вермишель,Çorbalar,1 käse,1 порция,300,170,22,9,5,estimate,g,169,1,56.7,7.3,3.0,1.7,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+95,Nohutly çorba,Гороховый суп,Çorbalar,1 käse,1 порция,300,200,28,12,5,estimate,g,205,-5,66.7,9.3,4.0,1.7,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+96,Süýt (az ýagly),Молоко (нежирное),Süýt önümleri,1 bardak,1 стакан,250,100,12,8,2,standard composition,ml,98,2,40.0,4.8,3.2,0.8,standard_reference,high,no,ok,"Low-fat milk depends on 1%, 1.5%, 2.5%; specify if possible."
+97,Kefir,Кефир,Süýt önümleri,1 bardak,1 стакан,250,130,12,8,5,standard composition,ml,125,5,52.0,4.8,3.2,2.0,standard_reference,high,no,ok,
+98,Smetana,Сметана,Süýt önümleri,1 çemçe,1 ложка,25,50,1,1,5,standard composition,g,53,-3,200.0,4.0,4.0,20.0,standard_reference,high,no,ok,
+99,Tworog (süzme peýnir),Творог,Süýt önümleri,1 käse,1 чашка,150,180,5,25,7,standard composition,g,183,-3,120.0,3.3,16.7,4.7,standard_reference,high,no,ok,Tworog varies by fat %; add low-fat/full-fat variants later.
+100,Brynza,Брынза,Süýt önümleri,1 bölek,1 кусок,40,110,1,7,8,standard composition,g,104,6,275.0,2.5,17.5,20.0,standard_reference,high,no,ok,
+101,Doňdurma,Мороженое,Süýt önümleri,1 sany,1 шт,80,160,20,3,8,estimate,g,164,-4,200.0,25.0,3.8,10.0,recipe_estimate,medium,no,ok,
+102,Gaýnan süýt,Кипячёное молоко,Süýt önümleri,1 bardak,1 стакан,250,160,12,8,9,estimate,ml,161,-1,64.0,4.8,3.2,3.6,recipe_estimate,medium,no,ok,
+103,Aýran,Айран,Süýt önümleri,1 bardak,1 стакан,250,90,9,7,3,estimate,ml,91,-1,36.0,3.6,2.8,1.2,recipe_estimate,medium,no,ok,
+104,Kola,Кола,Içgiler,1 bardak,1 стакан,330,140,35,0,0,standard composition,ml,140,0,42.4,10.6,0.0,0.0,standard_reference,high,no,ok,
+105,Gazly suw (süýji),Газировка,Içgiler,1 bardak,1 стакан,250,100,25,0,0,estimate,ml,100,0,40.0,10.0,0.0,0.0,recipe_estimate,medium,no,ok,
+106,Energetik içgi,Энергетик,Içgiler,1 bardak,1 банка,250,110,28,0,0,estimate,ml,112,-2,44.0,11.2,0.0,0.0,recipe_estimate,medium,no,ok,
+107,Çaý (şekerli),Чай с сахаром,Içgiler,1 bardak,1 стакан,200,35,9,0,0,estimate,ml,36,-1,17.5,4.5,0.0,0.0,recipe_estimate,medium,no,ok,
+108,Kompot,Компот,Içgiler,1 bardak,1 стакан,250,100,24,0,0,estimate,ml,96,4,40.0,9.6,0.0,0.0,recipe_estimate,medium,no,ok,
+109,Suw,Вода,Içgiler,1 bardak,1 стакан,250,0,0,0,0,standard composition,ml,0,0,0.0,0.0,0.0,0.0,standard_reference,high,no,ok,
+110,Kakao (süýtli),Какао с молоком,Içgiler,1 bardak,1 стакан,250,190,28,8,6,estimate,ml,198,-8,76.0,11.2,3.2,2.4,recipe_estimate,medium,no,ok,
+111,Limonad (öý),Домашний лимонад,Içgiler,1 bardak,1 стакан,250,90,22,0,0,estimate,ml,88,2,36.0,8.8,0.0,0.0,recipe_estimate,medium,no,ok,
+112,Üzüm şiresi,Виноградный сок,Içgiler,1 bardak,1 стакан,200,120,30,0,0,standard composition,ml,120,0,60.0,15.0,0.0,0.0,standard_reference,high,no,ok,
+113,Banan,Банан,Miweler,1 sany,1 шт,120,105,27,1,0,standard composition,g,112,-7,87.5,22.5,0.8,0.0,standard_reference,high,no,ok,
+114,Apelsin,Апельсин,Miweler,1 sany,1 шт,150,70,17,1,0,standard composition,g,72,-2,46.7,11.3,0.7,0.0,standard_reference,high,no,ok,
+115,Mandarin,Мандарин,Miweler,1 sany,1 шт,80,40,10,1,0,standard composition,g,44,-4,50.0,12.5,1.2,0.0,standard_reference,high,no,ok,
+116,Armyt,Груша,Miweler,1 sany,1 шт,170,100,27,1,0,standard composition,g,112,-12,58.8,15.9,0.6,0.0,standard_reference,high,no,ok,
+117,Şabdaly,Персик,Miweler,1 sany,1 шт,150,60,15,1,0,standard composition,g,64,-4,40.0,10.0,0.7,0.0,standard_reference,high,no,ok,
+118,Garaly,Слива,Miweler,1 sany,1 шт,60,30,8,0,0,standard composition,g,32,-2,50.0,13.3,0.0,0.0,standard_reference,high,no,ok,
+119,Çereşnýa,Черешня,Miweler,1 käse,1 чашка,150,95,24,2,0,standard composition,g,104,-9,63.3,16.0,1.3,0.0,standard_reference,high,no,ok,
+120,Ülje,Вишня,Miweler,1 käse,1 чашка,150,80,19,1,0,standard composition,g,80,0,53.3,12.7,0.7,0.0,standard_reference,high,no,ok,
+121,Limon,Лимон,Miweler,1 sany,1 шт,60,17,5,1,0,standard composition,g,24,-7,28.3,8.3,1.7,0.0,standard_reference,high,no,ok,
+122,Hurma (täze),Хурма,Miweler,1 sany,1 шт,150,120,31,1,0,standard composition,g,128,-8,80.0,20.7,0.7,0.0,standard_reference,high,no,ok,
+123,Kiwi,Киви,Miweler,1 sany,1 шт,75,45,11,1,0,standard composition,g,48,-3,60.0,14.7,1.3,0.0,standard_reference,high,no,ok,
+124,Çilek (ýertudana),Клубника,Miweler,1 käse,1 чашка,150,50,12,1,0,standard composition,g,52,-2,33.3,8.0,0.7,0.0,standard_reference,high,no,ok,
+125,Garagat,Смородина,Miweler,1 käse,1 чашка,150,90,22,2,0,standard composition,g,96,-6,60.0,14.7,1.3,0.0,standard_reference,high,no,ok,
+126,Behi,Айва,Miweler,1 sany,1 шт,200,110,28,1,0,standard composition,g,116,-6,55.0,14.0,0.5,0.0,standard_reference,high,no,ok,
+127,Kişmiş,Изюм,Miweler,1 çemçe,1 ложка,20,60,16,1,0,standard composition,g,68,-8,300.0,80.0,5.0,0.0,standard_reference,high,yes,text_or_category_corrected;name_verify,Original Kişde (kişmiş) mixed two terms; for raisins use Kişmiş. Use Kişde for dried apricot if local usage confirms.
+128,Hoz (içi),Грецкий орех,Hozlar we çigitler,1 çemçe,1 ложка,20,130,3,3,12,standard composition,g,132,-2,650.0,15.0,15.0,60.0,standard_reference,high,no,ok,
+129,Badam,Миндаль,Hozlar we çigitler,1 çemçe,1 ложка,20,115,4,4,10,standard composition,g,122,-7,575.0,20.0,20.0,50.0,standard_reference,high,no,ok,
+130,Pisse,Фисташки,Hozlar we çigitler,1 çemçe,1 ложка,20,115,6,4,9,standard composition,g,121,-6,575.0,30.0,20.0,45.0,standard_reference,high,no,ok,
+131,Ýer hozy (arahis),Арахис,Hozlar we çigitler,1 çemçe,1 ложка,20,115,3,5,10,standard composition,g,122,-7,575.0,15.0,25.0,50.0,standard_reference,high,no,ok,
+132,Günebakar çigit,Семечки,Hozlar we çigitler,1 çemçe,1 ложка,20,115,4,4,10,standard composition,g,122,-7,575.0,20.0,20.0,50.0,standard_reference,high,no,ok,
+133,Kelem (kapusta),Капуста,Gök-bakja,1 käse,1 чашка,100,25,6,1,0,standard composition,g,28,-3,25.0,6.0,1.0,0.0,standard_reference,high,no,ok,
+134,Burç (gök/bolgar),Перец болгарский,Gök-bakja,1 sany,1 шт,100,30,6,1,0,standard composition,g,28,2,30.0,6.0,1.0,0.0,standard_reference,high,no,ok,
+135,Badamjan,Баклажан,Gök-bakja,1 sany,1 шт,200,50,12,2,0,standard composition,g,56,-6,25.0,6.0,1.0,0.0,standard_reference,high,no,ok,
+136,Kädi,Тыква,Gök-bakja,1 bölek,1 кусок,150,40,10,1,0,standard composition,g,44,-4,26.7,6.7,0.7,0.0,standard_reference,high,no,ok,
+137,Sarymsak,Чеснок,Gök-bakja,1 diş,1 зубчик,5,7,2,0,0,standard composition,g,8,-1,140.0,40.0,0.0,0.0,standard_reference,high,no,ok,
+138,Şugundyr,Свёкла,Gök-bakja,1 sany,1 шт,100,43,10,2,0,standard composition,g,48,-5,43.0,10.0,2.0,0.0,standard_reference,high,no,ok,
+139,Ysmanak,Шпинат,Gök-bakja,1 käse,1 чашка,100,23,4,3,0,standard composition,g,28,-5,23.0,4.0,3.0,0.0,standard_reference,high,no,ok,
+140,Kabaçok,Кабачок,Gök-bakja,1 sany,1 шт,200,34,7,2,0,standard composition,g,36,-2,17.0,3.5,1.0,0.0,standard_reference,high,no,ok,
+141,Noýba (bişen),Фасоль варёная,Esasy önümler,1 käse,1 чашка,160,220,40,15,1,standard composition,g,229,-9,137.5,25.0,9.4,0.6,standard_reference,high,no,ok,
+142,Nohut (bişen),Нут варёный,Esasy önümler,1 käse,1 чашка,160,270,45,15,4,standard composition,g,276,-6,168.8,28.1,9.4,2.5,standard_reference,high,no,ok,
+143,Jöwen (mekgejöwen),Кукуруза,Gök-bakja,1 sany,1 початок,100,95,21,3,1,standard composition,g,105,-10,95.0,21.0,3.0,1.0,standard_reference,high,no,ok,
+144,Kömelek,Грибы,Gök-bakja,1 käse,1 чашка,100,25,3,3,0,standard composition,g,24,1,25.0,3.0,3.0,0.0,standard_reference,high,no,ok,
+145,Tomat pasta,Томатная паста,Goşundylar,1 çemçe,1 ложка,15,12,3,1,0,standard composition,g,16,-4,80.0,20.0,6.7,0.0,standard_reference,high,no,ok,
+146,Owsýanka (süle),Овсянка,Esasy önümler,1 käse,1 чашка,200,150,27,5,3,standard composition,g,155,-5,75.0,13.5,2.5,1.5,standard_reference,high,no,text_or_category_corrected,Avoid confusion with Şüle; app display uses Owsýanka first.
+147,Manka kaşasy,Манная каша,Esasy önümler,1 käse,1 чашка,250,200,35,6,5,estimate,g,209,-9,80.0,14.0,2.4,2.0,recipe_estimate,medium,no,text_or_category_corrected,
+148,Perlowka,Перловая каша,Esasy önümler,1 käse,1 чашка,180,170,35,5,1,standard composition,g,169,1,94.4,19.4,2.8,0.6,standard_reference,high,no,ok,
+149,Bulgur (bişen),Булгур,Esasy önümler,1 käse,1 чашка,180,190,40,6,1,standard composition,g,193,-3,105.6,22.2,3.3,0.6,standard_reference,high,no,ok,
+150,Etli makaron (flotça),Макароны по-флотски,Esasy önümler,1 käse,1 тарелка,250,380,45,18,14,estimate,g,378,2,152.0,18.0,7.2,5.6,recipe_estimate,medium,no,text_or_category_corrected,Renamed to clearer Turkmen/Russian-style dish label.
+151,Düýe eti,Верблюжатина,Et önümleri,1 bölek,1 порция,100,220,0,22,15,estimate,g,223,-3,220.0,0.0,22.0,15.0,recipe_estimate,medium,no,ok,
+152,Towuk döşi,Куриная грудка,Et önümleri,1 bölek,1 порция,120,200,0,37,5,standard composition,g,193,7,166.7,0.0,30.8,4.2,standard_reference,high,no,ok,
+153,Towuk budy,Куриное бедро,Et önümleri,1 bölek,1 порция,100,210,0,26,12,standard composition,g,212,-2,210.0,0.0,26.0,12.0,standard_reference,high,no,ok,
+154,Kolbasa,Колбаса,Et önümleri,1 bölek,1 кусок,50,150,1,6,13,standard composition,g,145,5,300.0,2.0,12.0,26.0,standard_reference,high,no,ok,
+155,Sosiska,Сосиска,Et önümleri,1 sany,1 шт,50,130,2,6,11,standard composition,g,131,-1,260.0,4.0,12.0,22.0,standard_reference,high,no,ok,
+156,Balyk (gowurylan),Жареная рыба,Et önümleri,1 bölek,1 порция,100,200,5,20,11,estimate,g,199,1,200.0,5.0,20.0,11.0,recipe_estimate,medium,no,ok,
+157,Konserwa balyk,Рыбные консервы,Et önümleri,1 bölek,1 порция,100,190,0,19,12,standard composition,g,184,6,190.0,0.0,19.0,12.0,standard_reference,high,no,ok,
+158,Ýumurtga (gowurylan),Яичница,Ýumurtga önümleri,1 sany,1 шт,60,120,1,7,9,estimate,g,113,7,200.0,1.7,11.7,15.0,recipe_estimate,medium,no,text_or_category_corrected,Moved from meat to egg category.
+159,Buterbrod (mesge-çörek),Бутерброд с маслом,Çalt tagamlar,1 sany,1 шт,95,320,42,7,14,estimate,g,322,-2,336.8,44.2,7.4,14.7,recipe_estimate,medium,no,ok,
+160,Şokolad,Шоколад,Süýjülik,1 bölek,1 кусок,25,135,14,2,8,standard composition,g,136,-1,540.0,56.0,8.0,32.0,standard_reference,high,no,ok,
+161,Şokoladly batonçik,Шоколадный батончик,Süýjülik,1 sany,1 шт,50,240,30,3,12,estimate,g,240,0,480.0,60.0,6.0,24.0,recipe_estimate,medium,no,ok,
+162,Pirožnoýe,Пирожное,Süýjülik,1 sany,1 шт,75,280,35,4,14,estimate,g,282,-2,373.3,46.7,5.3,18.7,recipe_estimate,medium,no,ok,
+163,Wafli,Вафли,Süýjülik,1 sany,1 шт,30,150,18,2,8,standard composition,g,152,-2,500.0,60.0,6.7,26.7,standard_reference,high,no,ok,
+164,Zefir,Зефир,Süýjülik,1 sany,1 шт,30,100,24,1,0,standard composition,g,100,0,333.3,80.0,3.3,0.0,standard_reference,high,no,ok,
+165,Marmelad,Мармелад,Süýjülik,1 sany,1 шт,25,80,20,0,0,standard composition,g,80,0,320.0,80.0,0.0,0.0,standard_reference,high,no,ok,
+166,Gozinak (kozinaki),Козинаки,Süýjülik,1 bölek,1 кусок,30,150,16,4,8,estimate,g,152,-2,500.0,53.3,13.3,26.7,recipe_estimate,medium,yes,text_or_category_corrected;name_verify,Renamed to Gozinak/Kozinaki; verify local spelling.
+167,Çakçak,Чак-чак,Süýjülik,1 bölek,1 кусок,40,180,28,3,7,estimate,g,187,-7,450.0,70.0,7.5,17.5,recipe_estimate,medium,no,ok,
+168,Duz,Соль,Goşundylar,1 çemçe,1 ложка,5,0,0,0,0,standard composition,g,0,0,0.0,0.0,0.0,0.0,standard_reference,high,no,ok,
+169,Ketçup,Кетчуп,Goşundylar,1 çemçe,1 ложка,15,18,4,0,0,standard composition,g,16,2,120.0,26.7,0.0,0.0,standard_reference,high,no,ok,
+170,Maýonez,Майонез,Goşundylar,1 çemçe,1 ложка,15,95,1,0,10,standard composition,g,94,1,633.3,6.7,0.0,66.7,standard_reference,high,no,ok,
+171,Sirke,Уксус,Goşundylar,1 çemçe,1 ложка,15,3,0,0,0,standard composition,g,0,3,20.0,0.0,0.0,0.0,standard_reference,high,no,ok,
+172,Çipsy,Чипсы,Paketli önümler,1 paket,1 пачка,30,160,15,2,10,standard composition,g,158,2,533.3,50.0,6.7,33.3,standard_reference,high,no,ok,
+173,Suhari (suhariki),Сухарики,Paketli önümler,1 paket,1 пачка,30,130,20,3,4,estimate,g,128,2,433.3,66.7,10.0,13.3,recipe_estimate,medium,no,ok,
+174,Çalt lapşa (doşirak),Лапша быстрого приготовления,Paketli önümler,1 sany,1 шт,90,410,55,9,17,estimate,g,409,1,455.6,61.1,10.0,18.9,recipe_estimate,medium,no,ok,
+175,Galeta,Галеты,Paketli önümler,1 sany,1 шт,15,60,11,1,1,standard composition,g,57,3,400.0,73.3,6.7,6.7,standard_reference,high,no,ok,
+176,Lagman,Лагман,Milli tagamlar,1 tabak,1 порция,350,430,50,18,17,estimate,g,425,5,122.9,14.3,5.1,4.9,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+177,Beşbarmak,Бешбармак,Milli tagamlar,1 tabak,1 порция,350,480,45,28,20,estimate,g,472,8,137.1,12.9,8.0,5.7,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+178,Etsiz palaw,Постный плов,Milli tagamlar,1 tabak,1 порция,300,450,75,8,14,estimate,g,458,-8,150.0,25.0,2.7,4.7,recipe_estimate,low,yes,local_recipe_verify;text_or_category_corrected,
+179,Dolma (kelemli),Долма,Milli tagamlar,1 sany,1 шт,60,90,8,4,5,estimate,g,93,-3,150.0,13.3,6.7,8.3,recipe_estimate,low,yes,local_recipe_verify,
+180,Golubsy,Голубцы,Milli tagamlar,1 sany,1 шт,120,180,14,9,9,estimate,g,173,7,150.0,11.7,7.5,7.5,recipe_estimate,low,yes,local_recipe_verify,
+181,Kotlet,Котлета,Et önümleri,1 sany,1 шт,90,230,8,14,15,estimate,g,223,7,255.6,8.9,15.6,16.7,recipe_estimate,medium,no,ok,
+182,Pelmeni,Пельмени,Hamyr işler,1 käse,1 тарелка,250,420,45,20,18,estimate,g,422,-2,168.0,18.0,8.0,7.2,recipe_estimate,medium,no,ok,
+183,Vareniki (kartoşkaly),Вареники с картошкой,Hamyr işler,1 käse,1 тарелка,250,320,50,10,9,estimate,g,321,-1,128.0,20.0,4.0,3.6,recipe_estimate,medium,no,ok,
+184,Şaşlyk (et),Шашлык,Et önümleri,1 şiş,1 шампур,150,380,2,28,28,estimate,g,372,8,253.3,1.3,18.7,18.7,recipe_estimate,medium,no,ok,
+185,Lýulýa kebap,Люля-кебаб,Et önümleri,1 sany,1 шт,100,280,3,18,21,estimate,g,273,7,280.0,3.0,18.0,21.0,recipe_estimate,medium,no,ok,
+186,Salat (pomidor-hyýar),Салат овощной,Salatlar,1 käse,1 порция,150,90,7,2,6,estimate,g,90,0,60.0,4.7,1.3,4.0,recipe_estimate,medium,no,ok,
+187,Olivýe salat,Салат Оливье,Salatlar,1 käse,1 порция,150,280,14,6,22,estimate,g,278,2,186.7,9.3,4.0,14.7,recipe_estimate,medium,no,ok,
+188,Vinegret,Винегрет,Salatlar,1 käse,1 порция,150,130,16,3,6,estimate,g,130,0,86.7,10.7,2.0,4.0,recipe_estimate,medium,no,ok,
+189,Buterbrod (kolbasaly),Бутерброд с колбасой,Çalt tagamlar,1 sany,1 шт,80,230,28,8,9,estimate,g,225,5,287.5,35.0,10.0,11.2,recipe_estimate,medium,no,ok,
+190,Hot-dog,Хот-дог,Çalt tagamlar,1 sany,1 шт,120,290,30,10,15,estimate,g,295,-5,241.7,25.0,8.3,12.5,recipe_estimate,medium,no,ok,
+191,Gamburger,Гамбургер,Çalt tagamlar,1 sany,1 шт,150,350,33,17,17,estimate,g,353,-3,233.3,22.0,11.3,11.3,recipe_estimate,medium,no,ok,
+192,Pizza (bölek),Пицца (кусок),Çalt tagamlar,1 bölek,1 кусок,120,290,34,12,12,estimate,g,292,-2,241.7,28.3,10.0,10.0,recipe_estimate,medium,no,ok,
+193,Şawarma,Шаурма,Çalt tagamlar,1 sany,1 шт,250,480,45,22,24,estimate,g,484,-4,192.0,18.0,8.8,9.6,recipe_estimate,medium,no,ok,
+194,Künji (kunjut),Кунжут,Hozlar we çigitler,1 çemçe,1 ложка,10,57,2,2,5,standard composition,g,61,-4,570.0,20.0,20.0,50.0,standard_reference,high,no,ok,
+195,Margarin,Маргарин,Goşundylar,1 çemçe,1 ложка,15,110,0,0,12,standard composition,g,108,2,733.3,0.0,0.0,80.0,standard_reference,high,no,ok,
+196,Greçka (çig),Гречка сухая,Esasy önümler,1 käse,1 чашка,180,560,110,22,6,çig/dry – standard composition,g,582,-22,311.1,61.1,12.2,3.3,dry_raw_reference,medium,no,macro_kcal_delta_review,
+197,Tüwi (çig),Рис сухой,Esasy önümler,1 käse,1 чашка,180,650,143,13,1,çig/dry – standard composition,g,633,17,361.1,79.4,7.2,0.6,dry_raw_reference,medium,no,ok,
+198,Gril çörek (tost),Тост,Hamyr işler,1 bölek,1 кусок,30,90,16,3,1,estimate,g,85,5,300.0,53.3,10.0,3.3,recipe_estimate,medium,no,ok,
+199,Gawunyň kaky,Сушёная дыня,Miweler,1 bölek,1 кусок,30,100,25,1,0,estimate – dried melon,g,104,-4,333.3,83.3,3.3,0.0,recipe_estimate,medium,no,ok,
+200,Tohumly nan (köp däneli),Хлеб мультизерновой,Hamyr işler,1 bölek,1 кусок,40,105,18,4,2,standard composition,g,106,-1,262.5,45.0,10.0,5.0,standard_reference,high,no,ok,
+201,Etli gutap,Гутап с мясом,Hamyr işler,1 sany,1 шт,120,340,30,13,18,estimate – fried/baked stuffed flatbread; verify local oil amount,g,334,6,283.3,25.0,10.8,15.0,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+202,Kädili gutap,Гутап с тыквой,Hamyr işler,1 sany,1 шт,120,280,38,6,12,estimate – pumpkin stuffed flatbread,g,284,-4,233.3,31.7,5.0,10.0,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+203,Kartoşkaly gutap,Гутап с картошкой,Hamyr işler,1 sany,1 шт,120,300,42,6,12,estimate – potato stuffed flatbread,g,300,0,250.0,35.0,5.0,10.0,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+204,Kädili manty,Манты с тыквой,Hamyr işler,1 sany,1 шт,90,145,22,5,5,estimate – pumpkin dumpling,g,153,-8,161.1,24.4,5.6,5.6,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+205,Kartoşkaly manty,Манты с картошкой,Hamyr işler,1 sany,1 шт,90,160,25,5,5,estimate – potato dumpling,g,165,-5,177.8,27.8,5.6,5.6,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+206,Gowrulan manty,Жареные манты,Hamyr işler,1 sany,1 шт,95,230,18,9,14,estimate – fried dumpling,g,234,-4,242.1,18.9,9.5,14.7,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+207,Buglama (etli gök önüm),Буглама с мясом и овощами,Milli tagamlar,1 tabak,1 порция,300,360,20,25,20,estimate – steamed meat and vegetables,g,360,0,120.0,6.7,8.3,6.7,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+208,Kazan kebap,Казан-кебаб,Milli tagamlar,1 tabak,1 порция,300,520,28,30,32,estimate – meat/potato/oil ratio varies,g,520,0,173.3,9.3,10.0,10.7,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+209,Gowurdak,Ковурдак,Milli tagamlar,1 tabak,1 порция,250,470,18,28,32,estimate – fried meat/offal dish,g,472,-2,188.0,7.2,11.2,12.8,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+210,Etli nohut nahary,Нут с мясом,Milli tagamlar,1 tabak,1 порция,300,420,45,25,14,estimate – chickpea and meat stew,g,406,14,140.0,15.0,8.3,4.7,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+211,Noýbaly et nahary,Фасоль с мясом,Milli tagamlar,1 tabak,1 порция,300,400,40,25,16,estimate – bean and meat stew,g,404,-4,133.3,13.3,8.3,5.3,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+212,Mäşli tüwi,Рис с машем,Milli tagamlar,1 tabak,1 порция,300,440,70,14,12,estimate – rice with mung bean,g,444,-4,146.7,23.3,4.7,4.0,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+213,Kädili palaw,Плов с тыквой,Milli tagamlar,1 tabak,1 порция,300,500,75,10,18,estimate – pumpkin pilaf,g,502,-2,166.7,25.0,3.3,6.0,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+214,Katykly dograma,Дограма с гатыком,Milli tagamlar,1 käse,1 порция,350,430,45,23,17,estimate – dograma variation with yogurt,g,425,5,122.9,12.9,6.6,4.9,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+215,Tüwi et bilen,Рис с мясом,Milli tagamlar,1 tabak,1 порция,300,520,65,22,20,estimate – simple rice and meat plate,g,528,-8,173.3,21.7,7.3,6.7,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+216,Kädili şüle,Каша с тыквой,Milli tagamlar,1 käse,1 порция,300,300,55,8,6,estimate – pumpkin/rice porridge,g,306,-6,100.0,18.3,2.7,2.0,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+217,Etli ýarma,Пшеничная каша с мясом,Milli tagamlar,1 käse,1 порция,300,390,50,20,12,estimate – wheat groat with meat,g,388,2,130.0,16.7,6.7,4.0,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+218,Towukly unaş,Унаш с курицей,Çorbalar,1 käse,1 тарелка,300,260,35,16,6,estimate – noodle/chicken soup,g,258,2,86.7,11.7,5.3,2.0,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+219,Etli unaş,Унаш с мясом,Çorbalar,1 käse,1 тарелка,300,300,35,18,9,estimate – noodle/meat soup,g,293,7,100.0,11.7,6.0,3.0,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+220,Gatykly unaş,Унаш с гатыком,Çorbalar,1 käse,1 тарелка,300,240,32,11,8,estimate – yogurt noodle soup,g,244,-4,80.0,10.7,3.7,2.7,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+221,Märcimek çorbasy,Чечевичный суп,Çorbalar,1 käse,1 тарелка,300,220,34,12,4,estimate – lentil soup,g,220,0,73.3,11.3,4.0,1.3,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+222,Balyk çorbasy,Рыбный суп,Çorbalar,1 käse,1 тарелка,300,190,14,18,7,estimate – fish soup,g,191,-1,63.3,4.7,6.0,2.3,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+223,Kädili çorba,Тыквенный суп,Çorbalar,1 käse,1 тарелка,300,150,24,5,4,estimate – pumpkin soup,g,152,-2,50.0,8.0,1.7,1.3,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+224,Kartoşkaly çorba,Картофельный суп,Çorbalar,1 käse,1 тарелка,300,190,30,6,5,estimate – potato soup,g,189,1,63.3,10.0,2.0,1.7,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+225,Nohutly et çorbasy,Суп с нутом и мясом,Çorbalar,1 käse,1 тарелка,300,290,30,18,10,estimate – chickpea meat soup,g,282,8,96.7,10.0,6.0,3.3,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+226,Tüwi çorbasy,Рисовый суп,Çorbalar,1 käse,1 тарелка,300,170,28,6,4,estimate – rice soup,g,172,-2,56.7,9.3,2.0,1.3,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+227,Süýtli unaş,Молочный суп с лапшой,Çorbalar,1 käse,1 тарелка,300,230,34,9,7,estimate – milk noodle soup,g,235,-5,76.7,11.3,3.0,2.3,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+228,Towukly wermişel çorba,Куриный суп с вермишелью,Çorbalar,1 käse,1 тарелка,300,220,25,16,6,estimate – chicken vermicelli soup,g,218,2,73.3,8.3,5.3,2.0,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+229,Kömelek çorbasy,Грибной суп,Çorbalar,1 käse,1 тарелка,300,160,18,6,8,estimate – mushroom soup,g,168,-8,53.3,6.0,2.0,2.7,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+230,Süýtli manka çorbasy,Молочная манная каша,Esasy önümler,1 käse,1 порция,250,230,38,8,6,estimate – milk semolina porridge,g,238,-8,92.0,15.2,3.2,2.4,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+231,Petir çörek,Патыр / пресная лепёшка,Hamyr işler,1 bölek,1 кусок,80,230,42,7,5,estimate – flatbread; recipe varies,g,241,-11,287.5,52.5,8.8,6.2,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+232,Ýagly çörek,Масляная лепёшка,Hamyr işler,1 bölek,1 кусок,90,320,42,7,14,estimate – bread with added fat,g,322,-2,355.6,46.7,7.8,15.6,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+233,Süýtli çörek,Молочная лепёшка,Hamyr işler,1 bölek,1 кусок,80,240,40,7,6,estimate – milk bread,g,242,-2,300.0,50.0,8.8,7.5,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+234,Künjüli çörek,Лепёшка с кунжутом,Hamyr işler,1 bölek,1 кусок,80,250,40,7,7,estimate – sesame bread,g,251,-1,312.5,50.0,8.8,8.8,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+235,Çelpek,Чельпек,Hamyr işler,1 sany,1 шт,70,260,35,5,12,estimate – fried flatbread,g,268,-8,371.4,50.0,7.1,17.1,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+236,Ýuka çörek,Тонкая лепёшка,Hamyr işler,1 sany,1 шт,50,145,28,4,2,estimate – thin flatbread,g,146,-1,290.0,56.0,8.0,4.0,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+237,Katyrma,Катырма,Hamyr işler,1 sany,1 шт,80,240,36,6,8,estimate – fried/pan bread; spelling verify,g,240,0,300.0,45.0,7.5,10.0,recipe_estimate,low,yes,added_extension;local_recipe_verify;local_spelling_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+238,Börek (kartoşkaly),Борек с картошкой,Hamyr işler,1 sany,1 шт,120,290,40,6,11,estimate – potato pastry,g,283,7,241.7,33.3,5.0,9.2,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+239,Börek (gökli),Борек с зеленью,Hamyr işler,1 sany,1 шт,120,260,34,7,10,estimate – greens pastry,g,254,6,216.7,28.3,5.8,8.3,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+240,Somsa (kartoşkaly),Самса с картошкой,Hamyr işler,1 sany,1 шт,120,300,40,6,13,estimate – potato samsa,g,301,-1,250.0,33.3,5.0,10.8,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+241,Somsa (kädi bilen),Самса с тыквой,Hamyr işler,1 sany,1 шт,120,280,38,6,11,estimate – pumpkin samsa,g,275,5,233.3,31.7,5.0,9.2,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+242,Almaly pirog,Пирог с яблоком,Süýjülik,1 bölek,1 кусок,100,280,42,4,11,estimate – apple pie slice,g,283,-3,280.0,42.0,4.0,11.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+243,Watrushka,Ватрушка,Süýjülik,1 sany,1 шт,80,240,34,7,8,estimate – cottage cheese pastry,g,236,4,300.0,42.5,8.8,10.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+244,Bulka,Булочка,Hamyr işler,1 sany,1 шт,60,190,34,5,4,standard composition – bakery roll estimate,g,192,-2,316.7,56.7,8.3,6.7,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+245,Suharik çörek,Сухарь,Paketli önümler,1 bölek,1 шт,10,40,8,1,1,standard composition – crisp bread/rusk,g,45,-5,400.0,80.0,10.0,10.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+246,Düýe süýdi,Верблюжье молоко,Süýt önümleri,1 bardak,1 стакан,250,115,12,8,5,estimate – camel milk varies,ml,125,-10,46.0,4.8,3.2,2.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+247,Geçi süýdi,Козье молоко,Süýt önümleri,1 bardak,1 стакан,250,170,11,9,10,standard composition,ml,170,0,68.0,4.4,3.6,4.0,standard_reference,high,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+248,Goýun süýdi,Овечье молоко,Süýt önümleri,1 bardak,1 стакан,250,270,13,14,18,standard composition,ml,270,0,108.0,5.2,5.6,7.2,standard_reference,high,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+249,Dorag,Творог домашний,Süýt önümleri,1 käse,1 порция,150,210,5,24,10,estimate – homemade curd/cottage cheese,g,206,4,140.0,3.3,16.0,6.7,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+250,Şor / aýran suwy,Сыворотка,Süýt önümleri,1 bardak,1 стакан,250,65,10,2,1,estimate – whey/strained yogurt liquid; local naming verify,g,57,8,26.0,4.0,0.8,0.4,recipe_estimate,medium,no,added_extension;local_spelling_verify,"Nutrient estimate is usable, but local naming/spelling should be verified with Turkmen users."
+251,Sarymsakly gatyk,Гатык с чесноком,Süýt önümleri,1 käse,1 порция,200,130,10,7,7,estimate – yogurt sauce,g,131,-1,65.0,5.0,3.5,3.5,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+252,Süýtli çaý şekerli,Чай с молоком и сахаром,Içgiler,1 bardak,1 стакан,200,95,15,3,3,estimate – milk tea with sugar,ml,99,-4,47.5,7.5,1.5,1.5,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+253,Gaýnan ýumurtga,Варёное яйцо,Ýumurtga önümleri,1 sany,1 шт,55,80,1,7,5,standard composition,g,77,3,145.5,1.8,12.7,9.1,standard_reference,high,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+254,Omlet,Омлет,Ýumurtga önümleri,1 porsiya,1 порция,120,210,2,13,16,estimate – 2 eggs with small fat,g,204,6,175.0,1.7,10.8,13.3,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+255,Ýumurtga çörek bilen,Яйцо с хлебом,Ýumurtga önümleri,1 porsiya,1 порция,120,240,25,11,10,estimate – egg plus bread,g,234,6,200.0,20.8,9.2,8.3,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+256,Bagyr (gowurylan),Жареная печень,Et önümleri,1 bölek,1 порция,100,220,4,24,12,estimate – fried liver,g,220,0,220.0,4.0,24.0,12.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+257,Bagyr (gaýnan),Варёная печень,Et önümleri,1 bölek,1 порция,100,165,4,26,5,standard composition – cooked liver estimate,g,165,0,165.0,4.0,26.0,5.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+258,Ýürek (bişen),Сердце варёное,Et önümleri,1 bölek,1 порция,100,185,1,27,8,standard composition – cooked heart estimate,g,184,1,185.0,1.0,27.0,8.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+259,Böwrek (bişen),Почки варёные,Et önümleri,1 bölek,1 порция,100,160,1,26,6,standard composition – cooked kidney estimate,g,162,-2,160.0,1.0,26.0,6.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+260,Dil (gaýnan),Язык варёный,Et önümleri,1 bölek,1 порция,100,250,2,19,18,standard composition – cooked tongue estimate,g,246,4,250.0,2.0,19.0,18.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+261,Kelle eti (gaýnan),Мясо головы варёное,Et önümleri,1 bölek,1 порция,100,260,0,24,18,estimate – head meat varies,g,258,2,260.0,0.0,24.0,18.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+262,Goýun guýrugy,Курдючный жир,Et önümleri,1 bölek,1 кусок,30,250,0,0,28,estimate – fat tail; very high fat,g,252,-2,833.3,0.0,0.0,93.3,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+263,Sygyr eti (gowurylan),Говядина жареная,Et önümleri,1 bölek,1 порция,100,300,0,25,22,estimate – fried beef,g,298,2,300.0,0.0,25.0,22.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+264,Goýun eti (gowurylan),Баранина жареная,Et önümleri,1 bölek,1 порция,100,340,0,24,27,estimate – fried lamb/mutton,g,339,1,340.0,0.0,24.0,27.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+265,Towuk ganaty (gowurylan),Куриные крылышки жареные,Et önümleri,1 bölek,1 шт,70,210,2,16,15,estimate – fried chicken wing,g,207,3,300.0,2.9,22.9,21.4,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+266,Towuk kotleti,Куриная котлета,Et önümleri,1 sany,1 шт,90,210,8,16,13,estimate – chicken cutlet,g,213,-3,233.3,8.9,17.8,14.4,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+267,Balyk kotleti,Рыбная котлета,Et önümleri,1 sany,1 шт,90,190,8,14,11,estimate – fish cutlet,g,187,3,211.1,8.9,15.6,12.2,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+268,Kazy,Казы,Et önümleri,1 bölek,1 кусок,50,180,0,8,16,estimate – sausage; local availability varies,g,176,4,360.0,0.0,16.0,32.0,recipe_estimate,medium,no,added_extension;local_spelling_verify,"Nutrient estimate is usable, but local naming/spelling should be verified with Turkmen users."
+269,Sujuk,Суджук,Et önümleri,1 bölek,1 кусок,50,210,1,13,17,standard composition – dry sausage estimate,g,209,1,420.0,2.0,26.0,34.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+270,Pastyrma,Пастырма,Et önümleri,1 bölek,1 кусок,50,130,1,16,7,standard composition – cured meat estimate,g,131,-1,260.0,2.0,32.0,14.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+271,Köfte,Кёфте,Et önümleri,1 sany,1 шт,80,220,5,14,15,estimate – meatball,g,211,9,275.0,6.2,17.5,18.8,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+272,Döner eti,Мясо для донера,Et önümleri,1 porsiya,1 порция,120,300,2,25,21,estimate – cooked döner meat only,g,297,3,250.0,1.7,20.8,17.5,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+273,Towuk naggets,Куриные наггетсы,Çalt tagamlar,6 sany,6 шт,100,290,18,15,18,standard composition – fast food estimate,g,294,-4,290.0,18.0,15.0,18.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+274,Balyk konserwa ýagda,Рыбные консервы в масле,Et önümleri,1 porsiya,1 порция,100,250,0,20,18,standard composition – canned fish in oil,g,242,8,250.0,0.0,20.0,18.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+275,Balyk konserwa suwda,Рыбные консервы в собственном соку,Et önümleri,1 porsiya,1 порция,100,130,0,24,3,standard composition – canned fish in water,g,123,7,130.0,0.0,24.0,3.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+276,Bulgur palaw,Плов из булгура,Esasy önümler,1 tabak,1 порция,300,430,70,12,11,estimate – bulgur pilaf,g,427,3,143.3,23.3,4.0,3.7,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+277,Greçka et bilen,Гречка с мясом,Esasy önümler,1 tabak,1 порция,300,420,52,22,14,estimate – buckwheat with meat,g,422,-2,140.0,17.3,7.3,4.7,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+278,Kartoşka püresi,Картофельное пюре,Esasy önümler,1 käse,1 порция,200,190,32,4,6,estimate – mashed potato with milk/butter,g,198,-8,95.0,16.0,2.0,3.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+279,Kartoşka gowurylan,Жареная картошка,Esasy önümler,1 tabak,1 порция,200,330,45,5,14,estimate – fried potatoes,g,326,4,165.0,22.5,2.5,7.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+280,Kartoşka peçde,Картошка запечённая,Esasy önümler,1 sany,1 шт,180,160,37,4,0,standard composition – baked potato,g,164,-4,88.9,20.6,2.2,0.0,standard_reference,high,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+281,Makaron peýnirli,Макароны с сыром,Esasy önümler,1 tabak,1 порция,250,420,55,16,16,estimate – pasta with cheese,g,428,-8,168.0,22.0,6.4,6.4,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+282,Makaron pomidor sously,Макароны с томатным соусом,Esasy önümler,1 tabak,1 порция,250,330,60,10,6,estimate – pasta with tomato sauce,g,334,-4,132.0,24.0,4.0,2.4,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+283,Owsyanka süýtli,Овсянка на молоке,Esasy önümler,1 käse,1 порция,250,240,38,10,6,estimate – oatmeal with milk,g,246,-6,96.0,15.2,4.0,2.4,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+284,Owsyanka suw bilen,Овсянка на воде,Esasy önümler,1 käse,1 порция,250,150,27,5,3,standard composition – oatmeal with water,g,155,-5,60.0,10.8,2.0,1.2,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+285,Manka suw bilen,Манная каша на воде,Esasy önümler,1 käse,1 порция,250,150,32,5,1,estimate – semolina with water,g,157,-7,60.0,12.8,2.0,0.4,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+286,Perlowka et bilen,Перловка с мясом,Esasy önümler,1 tabak,1 порция,300,380,48,20,12,estimate – barley with meat,g,380,0,126.7,16.0,6.7,4.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+287,Nohut püresi,Пюре из нута,Esasy önümler,1 käse,1 порция,200,300,45,15,8,estimate – chickpea mash,g,312,-12,150.0,22.5,7.5,4.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+288,Noýba nahary,Блюдо из фасоли,Esasy önümler,1 tabak,1 порция,250,310,50,17,6,estimate – bean dish,g,322,-12,124.0,20.0,6.8,2.4,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+289,Jöwen kaşasy,Кукурузная каша,Esasy önümler,1 käse,1 порция,250,210,45,5,3,estimate – corn porridge,g,227,-17,84.0,18.0,2.0,1.2,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+290,Tüwi süýtli,Рис на молоке,Esasy önümler,1 käse,1 порция,250,230,40,8,5,estimate – milk rice porridge,g,237,-7,92.0,16.0,3.2,2.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+291,Kelem salady,Салат из капусты,Salatlar,1 käse,1 порция,150,80,12,2,3,estimate – cabbage salad with small oil,g,83,-3,53.3,8.0,1.3,2.0,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+292,Käşir salady,Салат из моркови,Salatlar,1 käse,1 порция,150,110,16,2,5,estimate – carrot salad with oil,g,117,-7,73.3,10.7,1.3,3.3,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+293,Şugundyr salady,Салат из свёклы,Salatlar,1 käse,1 порция,150,120,18,3,5,estimate – beet salad with oil,g,129,-9,80.0,12.0,2.0,3.3,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+294,Koreýçe käşir,Морковь по-корейски,Salatlar,1 käse,1 порция,150,170,18,2,10,estimate – Korean carrot salad,g,170,0,113.3,12.0,1.3,6.7,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+295,Badamjan gowurylan,Баклажан жареный,Gök-bakja,1 käse,1 порция,150,180,12,3,14,estimate – fried eggplant,g,186,-6,120.0,8.0,2.0,9.3,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+296,Kabaçok gowurylan,Кабачок жареный,Gök-bakja,1 käse,1 порция,150,140,10,3,10,estimate – fried zucchini,g,142,-2,93.3,6.7,2.0,6.7,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+297,Kädi bişen,Тыква запечённая,Gök-bakja,1 bölek,1 кусок,200,70,17,2,0,standard composition – cooked pumpkin,g,76,-6,35.0,8.5,1.0,0.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+298,Turşy hyýar,Солёный огурец,Gök-bakja,1 sany,1 шт,60,10,2,0,0,standard composition – pickle,g,8,2,16.7,3.3,0.0,0.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+299,Duzlanan pomidor,Солёный помидор,Gök-bakja,1 sany,1 шт,100,20,4,1,0,estimate – salted tomato,g,20,0,20.0,4.0,1.0,0.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+300,Duzlanan kelem,Квашеная капуста,Gök-bakja,1 käse,1 порция,100,25,5,1,0,standard composition – sauerkraut/pickled cabbage,g,24,1,25.0,5.0,1.0,0.0,standard_reference,high,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+301,Ýeralma salady,Картофельный салат,Salatlar,1 käse,1 порция,150,210,22,4,11,estimate – potato salad with mayonnaise/oil,g,203,7,140.0,14.7,2.7,7.3,recipe_estimate,low,yes,added_extension;local_recipe_verify,New estimate row; verify local portion weight and oil/meat/dough ratio before treating as exact.
+302,Gök otlar,Зелень,Gök-bakja,1 desse,1 пучок,30,10,2,1,0,standard composition – herbs,g,12,-2,33.3,6.7,3.3,0.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+303,Ajy burç,Острый перец,Gök-bakja,1 sany,1 шт,15,6,1,0,0,standard composition – chili pepper,g,4,2,40.0,6.7,0.0,0.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+304,Sarymsakly sous,Чесночный соус,Goşundylar,1 çemçe,1 ложка,20,70,2,1,7,estimate – garlic sauce with mayonnaise/yogurt,g,75,-5,350.0,10.0,5.0,35.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+305,Adžika,Аджика,Goşundylar,1 çemçe,1 ложка,20,15,3,0,0,estimate – spicy sauce,g,12,3,75.0,15.0,0.0,0.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+306,Alma kaky,Сушёные яблоки,Miweler,1 bölek,1 порция,30,75,20,0,0,standard composition – dried apple estimate,g,80,-5,250.0,66.7,0.0,0.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+307,Garaly kaky,Чернослив,Miweler,1 sany,1 шт,10,24,6,0,0,standard composition – prune,g,24,0,240.0,60.0,0.0,0.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+308,Hurma / finik,Финик,Miweler,1 sany,1 шт,10,28,8,0,0,standard composition – date fruit,g,32,-4,280.0,80.0,0.0,0.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+309,Guradylan injir,Сушёный инжир,Miweler,1 sany,1 шт,20,50,13,1,0,standard composition – dried fig,g,56,-6,250.0,65.0,5.0,0.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+310,Tut kaky,Сушёная шелковица,Miweler,1 çemçe,1 ложка,20,65,15,1,0,estimate – dried mulberry,g,64,1,325.0,75.0,5.0,0.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+311,Nabat,Набат,Süýjülik,1 bölek,1 кусок,10,40,10,0,0,standard composition – rock sugar,g,40,0,400.0,100.0,0.0,0.0,standard_reference,high,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+312,Pekmez,Пекмез,Süýjülik,1 çemçe,1 ложка,20,60,15,0,0,estimate – grape/molasses syrup,g,60,0,300.0,75.0,0.0,0.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+313,Şerbet,Шербет,Içgiler,1 bardak,1 стакан,250,120,30,0,0,estimate – sweet drink,ml,120,0,48.0,12.0,0.0,0.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+314,Miwe çaýy,Фруктовый чай,Içgiler,1 bardak,1 стакан,200,5,1,0,0,estimate – unsweetened fruit tea,ml,4,1,2.5,0.5,0.0,0.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+315,Aýran gazly,Газированный айран,Içgiler,1 bardak,1 стакан,250,90,9,7,3,estimate – ayran variation,ml,91,-1,36.0,3.6,2.8,1.2,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+316,Künji pastasy (tahini),Тахини,Hozlar we çigitler,1 çemçe,1 ложка,15,90,3,3,8,standard composition – sesame paste,g,96,-6,600.0,20.0,20.0,53.3,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+317,Hozly süýji,Сладость с орехами,Süýjülik,1 bölek,1 кусок,40,190,20,4,10,estimate – nut sweet,g,186,4,475.0,50.0,10.0,25.0,recipe_estimate,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+318,Popkorn,Попкорн,Paketli önümler,1 käse,1 порция,30,120,22,3,3,standard composition – popcorn,g,127,-7,400.0,73.3,10.0,10.0,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+319,Kraker,Крекеры,Paketli önümler,1 paket,1 пачка,30,140,20,3,5,standard composition – crackers,g,137,3,466.7,66.7,10.0,16.7,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.
+320,Kukuruz taýajyk,Кукурузные палочки,Paketli önümler,1 paket,1 пачка,30,150,23,2,5,standard composition – corn puffs,g,145,5,500.0,76.7,6.7,16.7,standard_reference,medium,no,added_extension,Added extension row; standard/basic composition or simple estimate.

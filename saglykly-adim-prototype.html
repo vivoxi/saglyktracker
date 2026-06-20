@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="tk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saglykly ädim — prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.3.0/dist/tabler-icons.min.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+body{font-family:'Hanken Grotesk',sans-serif;background:#d9cfba;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:18px;padding:28px 12px 60px;line-height:1.4;}
+.sf{font-family:'Spectral',serif;}
+:root{--iv:#F2EAD9;--cr:#FCF7EC;--gn:#2F4A35;--gn2:#3d6044;--tc:#C26A41;--ink:#2B2620;--mut:#857a68;--line:#e6dbc4;--seg:#cdbf9f;}
+.dark{--iv:#16130F;--cr:#211C16;--gn:#9BBF9F;--gn2:#9BBF9F;--tc:#D98559;--ink:#EFE7D5;--mut:#9a8f7c;--line:#322a20;--seg:#3a3122;}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;}
+.ctl button{font-family:inherit;font-size:13px;padding:7px 15px;border-radius:999px;border:1px solid rgba(43,38,32,.2);background:rgba(252,247,236,.5);color:#4a4236;cursor:pointer;transition:.2s;}
+.ctl button.on{background:#2B2620;color:#F2EAD9;border-color:transparent;}
+.phone{width:340px;background:var(--iv);border-radius:42px;padding:9px;box-shadow:0 24px 60px rgba(40,30,15,.32);transition:background .3s;}
+.scr{position:relative;background:var(--iv);border-radius:34px;overflow:hidden;height:680px;display:flex;flex-direction:column;transition:background .3s;}
+.sbar{display:flex;justify-content:space-between;align-items:center;padding:11px 26px 4px;font-size:13px;color:var(--ink);font-weight:600;}
+.notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:96px;height:26px;background:#000;border-radius:0 0 16px 16px;}
+.body{flex:1;overflow-y:auto;padding-bottom:8px;}
+.body::-webkit-scrollbar{width:0;}
+.hd{position:relative;padding:14px 20px 12px;overflow:hidden;}
+.gulwm{position:absolute;top:-26px;right:-26px;width:150px;height:150px;color:var(--gn);opacity:.07;pointer-events:none;}
+.dark .gulwm{opacity:.13;}
+.greet{font-size:25px;color:var(--ink);font-weight:500;line-height:1.15;}
+.sub{font-size:13px;color:var(--mut);margin-top:4px;}
+.av{width:40px;height:40px;border-radius:50%;background:var(--gn);color:var(--iv);display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:600;flex-shrink:0;}
+.dark .av{color:#16130F;}
+.card{background:var(--cr);border:1px solid var(--line);border-radius:22px;padding:16px 18px;transition:background .3s,border-color .3s;}
+.lab{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);}
+.hero{margin:2px 16px 12px;display:flex;align-items:center;gap:8px;}
+.hstat{flex:1;display:flex;flex-direction:column;gap:14px;padding-left:6px;}
+.hstat .row{display:flex;gap:22px;}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:0 16px 12px;}
+.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden;}
+.bar>i{display:block;height:100%;background:var(--gn2);border-radius:9px;transition:width .55s cubic-bezier(.4,0,.2,1);}
+.cups{display:flex;gap:4px;margin:9px 0 11px;}
+.cups span{flex:1;height:16px;border-radius:3px;transition:background .3s;}
+.txtbtn{background:none;border:none;font-family:inherit;font-size:13px;color:var(--gn2);font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:0;}
+.spark{width:100%;height:34px;margin:8px 0 6px;}
+.adbox{margin:2px 16px 16px;border:1px dashed var(--line);border-radius:16px;padding:11px 16px;display:flex;align-items:center;justify-content:space-between;}
+.adtag{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);}
+.tbar{display:flex;background:var(--cr);border-top:1px solid var(--line);padding:9px 4px 20px;transition:background .3s;}
+.tab{flex:1;background:none;border:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;padding:3px 1px;font-family:inherit;}
+.tab i{font-size:23px;color:var(--ink);opacity:.45;transition:.2s;}
+.tab .lb{font-size:11px;color:var(--ink);opacity:.5;white-space:nowrap;letter-spacing:-.1px;transition:.2s;}
+.tab .dt{width:4px;height:4px;border-radius:50%;background:transparent;transition:.2s;}
+.tab.on i,.tab.on .lb{color:var(--gn);opacity:1;}
+.tab.on .lb{font-weight:600;}
+.tab.on .dt{background:var(--tc);}
+.meal{margin:0 16px 4px;}
+.mhd{display:flex;align-items:center;justify-content:space-between;padding:12px 2px 7px;}
+.mttl{font-size:14px;color:var(--ink);font-weight:600;}
+.mkc{font-size:12.5px;color:var(--mut);}
+.frow{display:flex;align-items:center;justify-content:space-between;background:var(--cr);border:1px solid var(--line);border-radius:15px;padding:11px 14px;margin-bottom:7px;animation:fin .26s ease-out;}
+@keyframes fin{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+.fn{font-size:14px;color:var(--ink);}
+.fp{font-size:12px;color:var(--mut);margin-top:2px;}
+.fk{font-size:13.5px;color:var(--ink);font-weight:600;}
+.addmeal{width:30px;height:30px;border-radius:10px;border:1px solid var(--line);background:var(--iv);color:var(--gn2);font-size:17px;cursor:pointer;}
+.icbtn{width:38px;height:38px;border-radius:13px;border:1px solid var(--line);background:var(--cr);color:var(--gn2);cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.addbig{position:absolute;left:16px;right:16px;bottom:78px;background:var(--gn);color:var(--iv);border:none;border-radius:17px;padding:15px;font-family:inherit;font-size:15px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 6px 20px rgba(47,74,53,.28);}
+.dark .addbig{color:#16130F;}
+.scrim{position:absolute;inset:0;background:rgba(20,15,8,.45);opacity:0;pointer-events:none;transition:opacity .26s;z-index:5;}
+.scrim.show{opacity:1;pointer-events:auto;}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--iv);border-radius:26px 26px 0 0;padding:8px 20px 26px;transform:translateY(103%);visibility:hidden;transition:transform .36s cubic-bezier(.32,.72,0,1),visibility 0s linear .36s;z-index:6;display:flex;flex-direction:column;max-height:92%;}
+.sheet.show{transform:none;visibility:visible;transition:transform .36s cubic-bezier(.32,.72,0,1);}
+.grab{width:40px;height:4px;border-radius:9px;background:var(--line);margin:5px auto 14px;}
+.sttl{font-size:17px;color:var(--ink);font-weight:600;margin-bottom:14px;}
+.srch{width:100%;background:var(--cr);border:1px solid var(--line);border-radius:13px;padding:12px 15px;font-family:inherit;font-size:14px;color:var(--ink);outline:none;}
+.srch:focus{border-color:var(--gn2);}
+.srch::placeholder{color:var(--mut);}
+.reslist{overflow-y:auto;margin-top:12px;}
+.reslist::-webkit-scrollbar{width:0;}
+.seclab{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:10px 2px 7px;}
+.res{display:flex;align-items:center;justify-content:space-between;padding:11px 4px;border-bottom:1px solid var(--line);cursor:pointer;}
+.step{display:flex;align-items:center;gap:18px;justify-content:center;margin:8px 0 6px;}
+.step button{width:46px;height:46px;border-radius:15px;border:1px solid var(--line);background:var(--cr);color:var(--gn2);font-size:23px;cursor:pointer;}
+.stepv{text-align:center;min-width:120px;}
+.ginput{display:flex;align-items:center;justify-content:center;gap:8px;margin:8px 0;}
+.ginput input{width:96px;text-align:center;background:var(--cr);border:1px solid var(--line);border-radius:13px;padding:13px;font-family:'Spectral',serif;font-size:22px;color:var(--ink);outline:none;}
+.ginput input:focus{border-color:var(--gn2);}
+.seg{display:flex;gap:7px;margin:16px 0;}
+.seg button{flex:1;font-family:inherit;font-size:12.5px;padding:11px 4px;border-radius:13px;border:1px solid var(--line);background:var(--cr);color:var(--mut);cursor:pointer;}
+.seg button.on{background:var(--gn);color:var(--iv);border-color:transparent;font-weight:600;}
+.dark .seg button.on{color:#16130F;}
+.pill{font-size:12px;color:var(--gn2);background:var(--cr);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;}
+.pill.on{background:var(--gn);color:var(--iv);border-color:transparent;}
+.dark .pill.on{color:#16130F;}
+.cfm{width:100%;background:var(--gn);color:var(--iv);border:none;border-radius:16px;padding:15px;font-family:inherit;font-size:15px;font-weight:600;cursor:pointer;margin-top:10px;}
+.dark .cfm{color:#16130F;}
+.snack{position:absolute;left:16px;right:16px;bottom:88px;background:var(--ink);color:var(--iv);border-radius:15px;padding:13px 17px;display:flex;align-items:center;justify-content:space-between;font-size:13.5px;transform:translateY(150%);opacity:0;transition:.32s;z-index:7;}
+.dark .snack{background:#EFE7D5;color:#16130F;}
+.snack.show{transform:none;opacity:1;}
+.snack button{background:none;border:none;color:var(--tc);font-family:inherit;font-size:13.5px;font-weight:600;cursor:pointer;}
+.stub{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;color:var(--mut);text-align:center;padding:0 44px;}
+.vessels{display:flex;gap:9px;flex-wrap:wrap;}
+.vessels button{flex:1;min-width:84px;font-family:inherit;background:var(--cr);border:1px solid var(--line);border-radius:14px;padding:14px 8px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--ink);font-size:13px;}
+.vessels button i{font-size:21px;color:var(--gn2);}
+.vessels button span{font-size:11.5px;color:var(--mut);}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;}}
+</style>
+</head>
+<body class="">
+<div class="ctl">
+  <button id="b-tk" class="on" onclick="loc('tk')">Türkmençe</button>
+  <button id="b-ru" onclick="loc('ru')">Русский</button>
+  <button id="b-th" onclick="theme()">Garaňky görnüş</button>
+</div>
+<div class="phone" id="phone">
+  <div class="scr" id="scr">
+    <div class="notch"></div>
+    <div class="sbar"><span>9:41</span><span><i class="ti ti-signal-4g"></i>&nbsp;<i class="ti ti-wifi"></i>&nbsp;<i class="ti ti-battery-3"></i></span></div>
+    <div class="body" id="body"></div>
+    <nav class="tbar" id="tbar" aria-label="nav"></nav>
+    <div class="scrim" id="scrim" onclick="closeSheets()"></div>
+
+    <div class="sheet" id="sh-search" style="height:72%;">
+      <div class="grab"></div>
+      <div class="sttl" id="t-addf">Iýmit goş</div>
+      <input class="srch" id="srch" oninput="renderRes()" placeholder="Gözle…">
+      <div class="reslist" id="reslist"></div>
+    </div>
+
+    <div class="sheet" id="sh-portion">
+      <div class="grab"></div>
+      <div class="sttl" id="p-name">—</div>
+      <div id="p-hh">
+        <div class="step">
+          <button onclick="qstep(-1)" aria-label="−">−</button>
+          <div class="stepv"><div class="sf" id="p-qty" style="font-size:23px;color:var(--ink);">1</div><div class="fp" id="p-portion">1 tarelka</div></div>
+          <button onclick="qstep(1)" aria-label="+">+</button>
+        </div>
+      </div>
+      <div id="p-g" style="display:none;">
+        <div class="ginput"><input id="p-grams" type="number" inputmode="numeric" oninput="gtype()" value="300"><span style="font-size:14px;color:var(--mut)">g</span></div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:center;gap:9px;margin:6px 0 2px;">
+        <span class="pill on" id="pill-hh" onclick="pmode('hh')">käse / sany</span>
+        <span class="pill" id="pill-g" onclick="pmode('g')">gram</span>
+      </div>
+      <div style="text-align:center;font-size:14px;color:var(--mut);margin-top:10px;" id="p-meta">300 g · 520 kcal</div>
+      <div class="seg" id="p-seg"></div>
+      <button class="cfm" id="p-cfm" onclick="confirmAdd()">Goş</button>
+    </div>
+
+    <div class="sheet" id="sh-water">
+      <div class="grab"></div>
+      <div class="sttl" id="t-water">Suw goş</div>
+      <div class="vessels" id="vessels"></div>
+    </div>
+
+    <div class="sheet" id="sh-weight">
+      <div class="grab"></div>
+      <div class="sttl" id="t-weight">Agram bellik</div>
+      <div class="step">
+        <button onclick="wstep(-1)" aria-label="−">−</button>
+        <div class="stepv"><div class="sf" id="w-val" style="font-size:27px;color:var(--ink);">72,4</div><div class="fp">kg</div></div>
+        <button onclick="wstep(1)" aria-label="+">+</button>
+      </div>
+      <button class="cfm" id="w-cfm" onclick="saveWeight()">Sakla</button>
+    </div>
+
+    <div class="sheet" id="sh-fast">
+      <div class="grab"></div>
+      <div class="sttl" id="t-fast">Açlyk başla</div>
+      <div class="seg" id="f-seg"></div>
+      <div style="text-align:center;font-size:13px;color:var(--mut);margin:4px 0 6px;" id="f-meta">16 sagat açlyk · 8 sagat iýmit</div>
+      <button class="cfm" id="f-cfm" onclick="startFast()">Başla</button>
+    </div>
+
+    <div class="snack" id="snack"><span id="snack-t">Saklandy</span><button onclick="undo()" id="snack-u">Yza al</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+var S={loc:'tk',tab:0,seq:0,goal:2000,water:6,weight:72.4,wtmp:72.4,fastP:'16:8',meal:'l',pm:'hh',sel:null,qty:1,last:null};
+var CAT={
+ corek:{tk:'Çörek (tamdyr)',ru:'Чурек',pt:'bölek',pr:'кусок',g:80,k:210,c:42,p:7,f:2},
+ chaysut:{tk:'Çaý süýt bilen',ru:'Чай с молоком',pt:'bardak',pr:'стакан',g:200,k:60,c:6,p:3,f:3},
+ pomyum:{tk:'Pomidorly ýumurtga',ru:'Яичница с помидором',pt:'käse',pr:'пиала',g:200,k:220,c:8,p:12,f:15},
+ palaw:{tk:'Towukly palaw',ru:'Плов с курицей',pt:'tarelka',pr:'тарелка',g:300,k:520,c:70,p:22,f:18},
+ alma:{tk:'Alma',ru:'Яблоко',pt:'sany',pr:'шт',g:180,k:95,c:25,p:0,f:0},
+ towukcorba:{tk:'Towuk çorba',ru:'Куриный суп',pt:'şakäse',pr:'миска',g:300,k:180,c:14,p:15,f:7},
+ manty:{tk:'Manty',ru:'Манты',pt:'sany',pr:'шт',g:90,k:180,c:18,p:9,f:8},
+ gatyk:{tk:'Gatyk',ru:'Гатык',pt:'käse',pr:'пиала',g:200,k:120,c:9,p:7,f:7},
+ banan:{tk:'Banan',ru:'Банан',pt:'sany',pr:'шт',g:120,k:105,c:27,p:1,f:0},
+ towukdosi:{tk:'Towuk döşi',ru:'Куриная грудка',pt:'bölek',pr:'кусок',g:120,k:200,c:0,p:37,f:5},
+ grecka:{tk:'Greçka (bişen)',ru:'Гречка варёная',pt:'käse',pr:'пиала',g:160,k:150,c:30,p:6,f:2},
+ somsa:{tk:'Somsa',ru:'Самса',pt:'sany',pr:'шт',g:120,k:330,c:30,p:12,f:18}
+};
+var REC=['towukcorba','banan','gatyk','manty','grecka','somsa','towukdosi'];
+var entries=[
+ {id:++S.seq,meal:'b',key:'corek',q:1},{id:++S.seq,meal:'b',key:'chaysut',q:1},{id:++S.seq,meal:'b',key:'pomyum',q:1},
+ {id:++S.seq,meal:'l',key:'palaw',q:1},{id:++S.seq,meal:'s',key:'alma',q:1}
+];
+var L={tk:{today:'Şu gün',food:'Iýmit',fast:'Açlyk',prog:'Statistika',prof:'Profil',greet:'Ertiriňiz haýýrly',sub:'15 iýun, ýekşenbe · Süleýman',steps:'Ädimler',goalw:'Maksat',stepsg:'10 000 ädim',water:'Suw',wateru:'käse',watadd:'Goş',fast2:'Açlyk aralygy',fleft:'galdy',weight:'Agram',wdelta:'−0,6 kg · 7 gün',cal:'Kaloriýa',calof:'galdy · 2 000',addf:'Iýmit goş',meals:{b:'Ertirlik',l:'Günortanlyk',s:'Garbanmak',d:'Agşamlyk'},carb:'Uglewod',prot:'Belok',fat:'Ýag',recent:'Soňky',all:'Hemmesi',srchp:'Gözle…',add:'Goş',hh:'käse / sany',gram:'gram',saved:'Saklandy',undo:'Yza al',stub:'Bu bölüm prototipde görkezilmeýär',adv:'Mahabat',left:'galan',waterT:'Suw goş',weightT:'Agram bellik',fastT:'Açlyk başla',fmeta:'16 sagat açlyk · 8 sagat iýmit',start:'Başla',sakla:'Sakla',ves:{c:'Käse 250 ml',b:'Bardak 200 ml',s:'Bulgur 100 ml',l:'Uly 500 ml'}},
+ru:{today:'Сегодня',food:'Еда',fast:'Голодание',prog:'Прогресс',prof:'Профиль',greet:'Доброе утро',sub:'15 июня, воскресенье · Сулейман',steps:'Шаги',goalw:'Цель',stepsg:'10 000 шагов',water:'Вода',wateru:'стак.',watadd:'Добавить',fast2:'Голодание',fleft:'осталось',weight:'Вес',wdelta:'−0,6 кг · 7 дн.',cal:'Калории',calof:'осталось · 2 000',addf:'Добавить еду',meals:{b:'Завтрак',l:'Обед',s:'Перекус',d:'Ужин'},carb:'Углеводы',prot:'Белки',fat:'Жиры',recent:'Недавние',all:'Все',srchp:'Поиск…',add:'Добавить',hh:'пиала / шт',gram:'грамм',saved:'Сохранено',undo:'Отмена',stub:'Этот раздел не показан в прототипе',adv:'Реклама',left:'осталось',waterT:'Добавить воду',weightT:'Записать вес',fastT:'Начать голодание',fmeta:'16 часов голод · 8 часов еда',start:'Начать',sakla:'Сохранить',ves:{c:'Пиала 250 мл',b:'Стакан 200 мл',s:'Чашка 100 мл',l:'Большой 500 мл'}}};
+var TABS=[['today','ti-target'],['food','ti-tools-kitchen-2'],['fast','ti-clock'],['prog','ti-chart-bar'],['prof','ti-user']];
+function t(){return L[S.loc];}
+function nm(k){return CAT[k][S.loc];}
+function pname(k){return S.loc==='tk'?CAT[k].pt:CAT[k].pr;}
+function num(n){return Math.round(n).toLocaleString('ru-RU').replace(/,/g,' ');}
+function dec(n){return n.toFixed(1).replace('.',',');}
+function totals(){var o={k:0,c:0,p:0,f:0};entries.forEach(function(e){var f=CAT[e.key];o.k+=f.k*e.q;o.c+=f.c*e.q;o.p+=f.p*e.q;o.f+=f.f*e.q;});return o;}
+function mealKc(m){var s=0;entries.forEach(function(e){if(e.meal===m)s+=CAT[e.key].k*e.q;});return Math.round(s);}
+function gul(){return '<svg class="gulwm" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M50 6 L70 30 L50 54 L30 30 Z"/><path d="M50 46 L70 70 L50 94 L30 70 Z"/><path d="M6 50 L30 30 L54 50 L30 70 Z"/><path d="M46 50 L70 30 L94 50 L70 70 Z"/><circle cx="50" cy="50" r="9"/></g></svg>';}
+function ringSvg(sz,r,frac,big,sub,col){var c=2*Math.PI*r,off=c*(1-Math.min(frac,1));col=col||'var(--gn2)';
+return '<svg width="'+sz+'" height="'+sz+'" viewBox="0 0 '+sz+' '+sz+'"><circle cx="'+sz/2+'" cy="'+sz/2+'" r="'+r+'" fill="none" stroke="var(--line)" stroke-width="'+(sz>90?9:7)+'"/><circle cx="'+sz/2+'" cy="'+sz/2+'" r="'+r+'" fill="none" stroke="'+col+'" stroke-width="'+(sz>90?9:7)+'" stroke-linecap="round" stroke-dasharray="'+c.toFixed(1)+'" stroke-dashoffset="'+off.toFixed(1)+'" transform="rotate(-90 '+sz/2+' '+sz/2+')" style="transition:stroke-dashoffset .6s cubic-bezier(.4,0,.2,1)"/><text x="'+sz/2+'" y="'+(sz/2-2)+'" text-anchor="middle" class="sf" fill="var(--ink)" font-size="'+(sz>90?22:15)+'" font-weight="500">'+big+'</text>'+(sub?'<text x="'+sz/2+'" y="'+(sz/2+(sz>90?16:13))+'" text-anchor="middle" fill="var(--mut)" font-size="'+(sz>90?10:9)+'" letter-spacing=".05em">'+sub+'</text>':'')+'</svg>';}
+function tabbar(){var h='';TABS.forEach(function(x,i){h+='<button class="tab'+(i===S.tab?' on':'')+'" onclick="SG.go('+i+')"><span class="dt"></span><i class="ti '+x[1]+'"></i><span class="lb">'+t()[x[0]]+'</span></button>';});document.getElementById('tbar').innerHTML=h;}
+
+function today(){var o=totals();var d=t();
+var cups='';for(var i=0;i<8;i++)cups+='<span style="background:'+(i<S.water?'var(--gn2)':'var(--line)')+'"></span>';
+return '<div class="hd">'+gul()+'<div style="display:flex;justify-content:space-between;align-items:flex-start;position:relative;"><div><div class="sf greet">'+d.greet+'</div><div class="sub">'+d.sub+'</div></div><div class="av">S</div></div></div>'
++'<div class="hero card">'+ringSvg(128,42,0.78,'7 842',(d.steps).toUpperCase())+'<div class="hstat"><div><div class="lab">'+d.goalw+'</div><div class="sf" style="font-size:17px;color:var(--ink);margin-top:2px">'+d.stepsg+'</div></div><div class="row"><div><div class="sf" style="font-size:19px;color:var(--ink)">5,2</div><div class="fp">km</div></div><div><div class="sf" style="font-size:19px;color:var(--ink)">312</div><div class="fp">kkal</div></div></div></div></div>'
++'<div class="grid">'
+ +'<div class="card"><div style="display:flex;justify-content:space-between"><span class="lab">'+d.water+'</span></div><div class="sf" style="font-size:21px;color:var(--ink);margin-top:5px">'+S.water+' / 8 <span style="font-size:12px;color:var(--mut)">'+d.wateru+'</span></div><div class="cups">'+cups+'</div><button class="txtbtn" onclick="SG.openWater()"><i class="ti ti-plus"></i>'+d.watadd+'</button></div>'
+ +'<div class="card" onclick="SG.openFast()" style="cursor:pointer"><span class="lab">'+d.fast2+'</span><div style="display:flex;align-items:center;gap:10px;margin-top:8px">'+ringSvg(58,22,0.35,'16:8','',('var(--tc)'))+'<div><div class="sf" style="font-size:20px;color:var(--ink)">10:24</div><div class="fp">'+d.fleft+'</div></div></div></div>'
+ +'<div class="card"><div style="display:flex;justify-content:space-between"><span class="lab">'+d.weight+'</span><button class="txtbtn" onclick="SG.openWeight()" style="font-size:17px"><i class="ti ti-plus"></i></button></div><div class="sf" style="font-size:23px;color:var(--ink);margin-top:4px" id="td-w">'+dec(S.weight)+' <span style="font-size:13px;color:var(--mut)">kg</span></div><svg class="spark" viewBox="0 0 120 34" preserveAspectRatio="none"><polyline points="2,22 22,18 42,24 62,14 82,17 102,11 118,13" fill="none" stroke="var(--tc)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="fp">'+d.wdelta+'</div></div>'
+ +'<div class="card" onclick="SG.go(1)" style="cursor:pointer"><span class="lab">'+d.cal+'</span><div style="display:flex;align-items:center;gap:10px;margin-top:8px">'+ringSvg(58,22,o.k/S.goal,'','')+'<div><div class="sf" style="font-size:20px;color:var(--ink)" id="td-k">'+num(o.k)+'</div><div class="fp">'+d.calof+'</div></div></div></div>'
++'</div>'
++'<div class="adbox"><span class="adtag">'+d.adv+'</span><span style="font-size:12px;color:var(--mut)">— — —</span></div>'
++'<div style="height:20px"></div>';}
+
+function food(){var o=totals();var d=t();var ml='';
+['b','l','s','d'].forEach(function(m){var rows='';entries.filter(function(e){return e.meal===m;}).forEach(function(e){rows+='<div class="frow"><div><div class="fn">'+nm(e.key)+'</div><div class="fp">'+e.q+' '+pname(e.key)+' · '+(CAT[e.key].g*e.q)+' g</div></div><div class="fk">'+num(CAT[e.key].k*e.q)+'</div></div>';});
+ml+='<div class="meal"><div class="mhd"><span class="mttl">'+d.meals[m]+'</span><span style="display:flex;align-items:center;gap:11px"><span class="mkc">'+num(mealKc(m))+' kkal</span><button class="addmeal" onclick="SG.openSearch(\''+m+'\')" aria-label="+">+</button></span></div>'+rows+'</div>';});
+function mac(lab,v,goal,col){return '<div style="margin-top:10px"><div style="display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-bottom:5px"><span>'+lab+'</span><span style="color:var(--ink)">'+Math.round(v)+' g</span></div><div class="bar"><i style="width:'+(Math.min(v/goal,1)*100)+'%;background:'+col+'"></i></div></div>';}
+return '<div class="hd" style="padding-bottom:6px"><div style="display:flex;align-items:center;justify-content:space-between"><button class="icbtn" aria-label="prev"><i class="ti ti-chevron-left"></i></button><div style="text-align:center"><div class="sf" style="font-size:17px;color:var(--ink);font-weight:500">'+d.sub.split(' · ')[0]+'</div><div class="fp">'+d.today+'</div></div><button class="icbtn" aria-label="next"><i class="ti ti-chevron-right"></i></button></div></div>'
++'<div class="card" style="margin:2px 16px 14px;display:flex;align-items:center;gap:18px">'+ringSvg(120,40,o.k/S.goal,num(o.k),d.left.toUpperCase())+'<div style="flex:1">'+mac(d.carb,o.c,250,'#8aa06b')+mac(d.prot,o.p,100,'var(--tc)')+mac(d.fat,o.f,65,'#c9a24a')+'</div></div>'
++ml+'<div style="height:118px"></div>'
++'<button class="addbig" onclick="SG.openSearch(\'d\')"><i class="ti ti-plus"></i>'+d.addf+'</button>';}
+
+function stub(){return '<div class="stub"><i class="ti ti-flower" style="font-size:32px;color:var(--tc)"></i><div style="font-size:14px">'+t().stub+'</div></div>';}
+
+function render(){var b=document.getElementById('body');
+if(S.tab===0)b.innerHTML=today();else if(S.tab===1)b.innerHTML=food();else b.innerHTML=stub();
+document.getElementById('t-addf').textContent=t().addf;document.getElementById('srch').placeholder=t().srchp;
+document.getElementById('p-cfm').textContent=t().add;document.getElementById('pill-hh').textContent=t().hh;document.getElementById('pill-g').textContent=t().gram;
+document.getElementById('t-water').textContent=t().waterT;document.getElementById('t-weight').textContent=t().weightT;
+document.getElementById('t-fast').textContent=t().fastT;document.getElementById('f-meta').textContent=t().fmeta;
+document.getElementById('f-cfm').textContent=t().start;document.getElementById('w-cfm').textContent=t().sakla;
+document.getElementById('snack-u').textContent=t().undo;
+var vh='';var vk={c:'ti-bowl',b:'ti-glass-full',s:'ti-cup',l:'ti-bottle'};['c','b','s','l'].forEach(function(k){vh+='<button onclick="SG.addWater(\''+k+'\')"><i class="ti '+vk[k]+'"></i>'+t().ves[k]+'</button>';});document.getElementById('vessels').innerHTML=vh;
+var fs='';['16:8','18:6','custom'].forEach(function(p){fs+='<button class="'+(p===S.fastP?'on':'')+'" onclick="SGf(\''+p+'\')">'+(p==='custom'?(S.loc==='tk'?'Öz':'Свой'):p)+'</button>';});document.getElementById('f-seg').innerHTML=fs;
+tabbar();}
+
+function renderRes(){var q=document.getElementById('srch').value.toLowerCase();var keys=Object.keys(CAT).filter(function(k){return !q||CAT[k].tk.toLowerCase().indexOf(q)>=0||CAT[k].ru.toLowerCase().indexOf(q)>=0;});
+var h='';if(!q){h+='<div class="seclab">'+t().recent+'</div>';REC.forEach(function(k){h+=resRow(k);});h+='<div class="seclab">'+t().all+'</div>';keys.forEach(function(k){if(REC.indexOf(k)<0)h+=resRow(k);});}
+else keys.forEach(function(k){h+=resRow(k);});
+document.getElementById('reslist').innerHTML=h||'<div class="fp" style="padding:14px 4px">—</div>';}
+function resRow(k){var f=CAT[k];return '<div class="res" onclick="SG.pick(\''+k+'\')"><div><div class="fn">'+nm(k)+'</div><div class="fp">1 '+pname(k)+' · '+f.g+' g</div></div><div class="fk">'+f.k+'</div></div>';}
+function show(id,on){document.getElementById(id).classList.toggle('show',on);}
+
+var SG={
+ go:function(i){S.tab=i;render();},
+ openWater:function(){show('scrim',true);show('sh-water',true);},
+ addWater:function(){if(S.water<12)S.water++;closeSheets();render();toast();},
+ openWeight:function(){S.wtmp=S.weight;document.getElementById('w-val').textContent=dec(S.wtmp);show('scrim',true);show('sh-weight',true);},
+ openFast:function(){show('scrim',true);show('sh-fast',true);},
+ openSearch:function(m){S.meal=m;document.getElementById('srch').value='';renderRes();show('scrim',true);show('sh-search',true);},
+ pick:function(k){S.sel=k;S.qty=1;S.pm='hh';show('sh-search',false);portion();show('sh-portion',true);}
+};
+function portion(){var f=CAT[S.sel];document.getElementById('p-name').textContent=nm(S.sel);
+document.getElementById('p-hh').style.display=S.pm==='hh'?'block':'none';
+document.getElementById('p-g').style.display=S.pm==='g'?'block':'none';
+document.getElementById('pill-hh').classList.toggle('on',S.pm==='hh');
+document.getElementById('pill-g').classList.toggle('on',S.pm==='g');
+upd();var seg='';['b','l','s','d'].forEach(function(m){seg+='<button class="'+(m===S.meal?'on':'')+'" onclick="SGp(\''+m+'\')">'+t().meals[m]+'</button>';});document.getElementById('p-seg').innerHTML=seg;}
+function upd(){var f=CAT[S.sel];
+document.getElementById('p-qty').textContent=(S.qty%1?dec(S.qty):S.qty);
+document.getElementById('p-portion').textContent='1 '+pname(S.sel);
+if(S.pm==='g')document.getElementById('p-grams').value=Math.round(f.g*S.qty);
+document.getElementById('p-meta').textContent=Math.round(f.g*S.qty)+' g · '+num(f.k*S.qty)+' kcal';}
+window.SGp=function(m){S.meal=m;portion();};
+window.SGf=function(p){S.fastP=p;render();show('scrim',true);show('sh-fast',true);};
+window.qstep=function(d){S.qty=Math.max(0.5,Math.round((S.qty+d*0.5)*10)/10);upd();};
+window.gtype=function(){var f=CAT[S.sel];var g=parseFloat(document.getElementById('p-grams').value)||0;S.qty=g/f.g;document.getElementById('p-meta').textContent=Math.round(g)+' g · '+num(f.k*S.qty)+' kcal';};
+window.pmode=function(m){S.pm=m;portion();};
+window.confirmAdd=function(){entries.push({id:++S.seq,meal:S.meal,key:S.sel,q:Math.round(S.qty*10)/10});S.last=S.seq;closeSheets();render();toast();};
+window.wstep=function(d){S.wtmp=Math.round((S.wtmp+d*0.1)*10)/10;document.getElementById('w-val').textContent=dec(S.wtmp);};
+window.saveWeight=function(){S.weight=S.wtmp;closeSheets();render();toast();};
+window.startFast=function(){closeSheets();toast();};
+window.undo=function(){if(S.last){entries=entries.filter(function(e){return e.id!==S.last;});S.last=null;render();}document.getElementById('snack').classList.remove('show');};
+window.closeSheets=function(){['scrim','sh-search','sh-portion','sh-water','sh-weight','sh-fast'].forEach(function(id){show(id,false);});};
+function toast(){var s=document.getElementById('snack');document.getElementById('snack-t').textContent=t().saved;s.classList.add('show');clearTimeout(window._tt);window._tt=setTimeout(function(){s.classList.remove('show');},2600);}
+window.loc=function(l){S.loc=l;document.documentElement.lang=l;document.getElementById('b-tk').classList.toggle('on',l==='tk');document.getElementById('b-ru').classList.toggle('on',l==='ru');render();};
+window.theme=function(){var d=document.body.classList.toggle('dark');var b=document.getElementById('b-th');b.textContent=d?(S.loc==='tk'?'Açyk görnüş':'Светлая тема'):(S.loc==='tk'?'Garaňky görnüş':'Тёмная тема');};
+window.SG=SG;
+render();
+})();
+</script>
+</body>
+</html>

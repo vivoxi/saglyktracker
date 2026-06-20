@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Archivo:wght@500;600;700;800;900&family=Space+Mono:wght@400;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    html,body{margin:0;padding:0;background:#76777b;}
+    *{box-sizing:border-box;}
+    .sb-hide::-webkit-scrollbar{display:none;}
+    .sb-hide{scrollbar-width:none;}
+  </style>
+</helmet>
+
+<div style="min-height:100vh;background:#76777b;font-family:'Manrope',system-ui,sans-serif;padding:56px 56px 96px;color:#fff;">
+
+  <!-- ===== Intro ===== -->
+  <div style="max-width:1180px;margin:0 auto 64px;">
+    <div style="font-family:'Manrope',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,0.55);margin-bottom:14px;">Saglykly ädim · Healthy Step — three more directions</div>
+    <h1 style="font-family:'Manrope',sans-serif;font-weight:800;font-size:46px;line-height:1.05;letter-spacing:-1px;margin:0 0 18px;max-width:20ch;">Three fresh takes on the “Today” screen</h1>
+    <p style="font-size:17px;line-height:1.6;max-width:64ch;color:rgba(255,255,255,0.8);margin:0 0 28px;">Same screen, same realistic data as before — three brand-new identities, each in light and dark, with an app-icon concept and a shareable card. Turkmen primary, Russian secondary. Pick any one and I’ll build out Food logging and the Fasting timer.</p>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;">
+      <div style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.14);border-radius:14px;padding:14px 18px;font-size:14px;line-height:1.45;max-width:340px;"><b style="font-weight:700;">D · Aurora Glass</b><br><span style="color:rgba(255,255,255,0.7);">Frosted glass over a soft aurora field. Premium, weightless, modern iOS.</span></div>
+      <div style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.14);border-radius:14px;padding:14px 18px;font-size:14px;line-height:1.45;max-width:340px;"><b style="font-weight:700;">E · Neo-Brutalist Grid</b><br><span style="color:rgba(255,255,255,0.7);">Paper, hard black strokes, cobalt accent, monospace data. Confident & tech.</span></div>
+      <div style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.14);border-radius:14px;padding:14px 18px;font-size:14px;line-height:1.45;max-width:340px;"><b style="font-weight:700;">F · Soft Clay</b><br><span style="color:rgba(255,255,255,0.7);">Pillowy pastel surfaces, rounded and friendly. Warm, tactile wellness.</span></div>
+    </div>
+  </div>
+
+  <!-- ============================================================= -->
+  <!-- DIRECTION D — AURORA GLASS                                     -->
+  <!-- ============================================================= -->
+  <section data-screen-label="Direction D" style="max-width:1180px;margin:0 auto 16px;">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:28px;">
+      <div>
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:8px;">
+          <span style="font-family:'Manrope',sans-serif;font-size:13px;font-weight:700;color:#1B1736;background:linear-gradient(90deg,#9C8BFF,#43E0CC);border-radius:999px;padding:5px 14px;letter-spacing:0.5px;">DIRECTION D</span>
+          <h2 style="font-family:'Manrope',sans-serif;font-weight:800;font-size:30px;margin:0;letter-spacing:-0.6px;">Aurora · Glass</h2>
+        </div>
+        <p style="margin:0;font-size:15px;color:rgba(255,255,255,0.72);max-width:60ch;">Translucent frosted cards float over a soft aurora field. A violet→teal gradient ring is the signature. Airy, premium, unmistakably modern iOS 18.</p>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <span style="width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,#EEF0FB,#CFF7EE);box-shadow:inset 0 0 0 1px rgba(0,0,0,0.08);"></span>
+        <span style="width:26px;height:26px;border-radius:7px;background:#7C6CFF;"></span>
+        <span style="width:26px;height:26px;border-radius:7px;background:#2BD9C4;"></span>
+        <span style="width:26px;height:26px;border-radius:7px;background:#0B0A1A;"></span>
+        <span style="font-size:12px;color:rgba(255,255,255,0.6);margin-left:6px;">Manrope · glass</span>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:40px;align-items:flex-start;flex-wrap:wrap;">
+
+      <!-- ----- D · LIGHT ----- -->
+      <div style="display:flex;flex-direction:column;align-items:center;gap:14px;">
+        <span style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);">Açyk · Light</span>
+        <div style="width:372px;height:806px;border-radius:54px;overflow:hidden;position:relative;background:radial-gradient(120% 75% at 0% 0%,#DDE1FF 0%,rgba(221,225,255,0) 52%),radial-gradient(105% 65% at 100% 6%,#C8F6EC 0%,rgba(200,246,236,0) 55%),radial-gradient(95% 60% at 85% 102%,#FBD7E8 0%,rgba(251,215,232,0) 52%),#EEF0FB;box-shadow:0 0 0 11px #14110d,0 0 0 13px #2a2620,0 50px 90px rgba(0,0,0,0.4);font-family:'Manrope',sans-serif;">
+          <div style="position:absolute;top:13px;left:50%;transform:translateX(-50%);width:112px;height:34px;border-radius:20px;background:#000;z-index:40;"></div>
+          <div style="position:absolute;top:0;left:0;right:0;height:54px;display:flex;align-items:center;justify-content:space-between;padding:18px 30px 0;z-index:30;">
+            <span style="font-weight:700;font-size:16px;color:#1B1736;">9:41</span>
+            <span style="display:flex;gap:7px;align-items:center;">
+              <svg width="18" height="11" viewBox="0 0 18 11"><rect x="0" y="7" width="3" height="4" rx="0.6" fill="#1B1736"/><rect x="4.5" y="4.8" width="3" height="6.2" rx="0.6" fill="#1B1736"/><rect x="9" y="2.6" width="3" height="8.4" rx="0.6" fill="#1B1736"/><rect x="13.5" y="0" width="3" height="11" rx="0.6" fill="#1B1736"/></svg>
+              <svg width="16" height="11" viewBox="0 0 16 11"><path d="M8 2.7c2.1 0 4 .8 5.4 2.2l1-1A9 9 0 0 0 8 1a9 9 0 0 0-6.4 2.9l1 1A7.6 7.6 0 0 1 8 2.7Z" fill="#1B1736"/><path d="M8 6c1.2 0 2.3.5 3.1 1.3l1-1A6 6 0 0 0 8 4.6 6 6 0 0 0 3.9 6.3l1 1A4.4 4.4 0 0 1 8 6Z" fill="#1B1736"/><circle cx="8" cy="9.4" r="1.4" fill="#1B1736"/></svg>
+              <svg width="25" height="12" viewBox="0 0 25 12"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="#1B1736" stroke-opacity="0.4" fill="none"/><rect x="2" y="2" width="16" height="8" rx="1.6" fill="#1B1736"/><path d="M23 4v4c.7-.3 1.2-1 1.2-2S23.7 4.3 23 4Z" fill="#1B1736" fill-opacity="0.45"/></svg>
+            </span>
+          </div>
+          <div class="sb-hide" style="position:absolute;inset:0;overflow:auto;padding:64px 18px 104px;">
+            <div style="margin-bottom:22px;">
+              <div style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#7C6CFF;margin-bottom:6px;">15 Iýun, Duşenbe</div>
+              <div style="font-size:30px;font-weight:800;letter-spacing:-0.8px;color:#1B1736;line-height:1.05;">Ertiriňiz haýyrly</div>
+              <div style="font-size:14px;color:rgba(27,23,54,0.55);margin-top:3px;font-weight:500;">Доброе утро · Aýgül</div>
+            </div>
+            <!-- steps hero glass -->
+            <div style="position:relative;border-radius:28px;padding:26px 22px;margin-bottom:14px;background:rgba(255,255,255,0.55);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,0.7);box-shadow:0 10px 30px rgba(67,55,140,0.12);display:flex;flex-direction:column;align-items:center;">
+              <div style="position:relative;width:178px;height:178px;">
+                <svg viewBox="0 0 100 100" style="width:178px;height:178px;transform:rotate(-90deg);"><defs><linearGradient id="dl-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C6CFF"/><stop offset="1" stop-color="#2BD9C4"/></linearGradient></defs><circle cx="50" cy="50" r="43" fill="none" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="9"/><circle cx="50" cy="50" r="43" fill="none" stroke="url(#dl-grad)" stroke-width="9" stroke-linecap="round" stroke-dasharray="270.2" stroke-dashoffset="59.4"/></svg>
+                <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+                  <div style="font-size:42px;font-weight:800;letter-spacing:-1.8px;color:#1B1736;line-height:1;white-space:nowrap;">7 842</div>
+                  <div style="font-size:12px;color:rgba(27,23,54,0.5);margin-top:4px;font-weight:600;letter-spacing:0.5px;">ÄDIMLER</div>
+                </div>
+              </div>
+              <div style="display:flex;gap:34px;margin-top:20px;">
+                <div style="text-align:center;"><div style="font-size:18px;font-weight:700;color:#1B1736;">10 000</div><div style="font-size:11px;color:rgba(27,23,54,0.5);margin-top:2px;font-weight:600;">Maksat</div></div>
+                <div style="width:1px;background:rgba(27,23,54,0.12);"></div>
+                <div style="text-align:center;"><div style="font-size:18px;font-weight:700;color:#1B1736;">5,2</div><div style="font-size:11px;color:rgba(27,23,54,0.5);margin-top:2px;font-weight:600;">km</div></div>
+                <div style="width:1px;background:rgba(27,23,54,0.12);"></div>
+                <div style="text-align:center;"><div style="font-size:18px;font-weight:700;color:#1B1736;">312</div><div style="font-size:11px;color:rgba(27,23,54,0.5);margin-top:2px;font-weight:600;">kkal</div></div>
+              </div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+              <!-- water -->
+              <div style="border-radius:24px;padding:18px;background:rgba(255,255,255,0.55);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,0.7);box-shadow:0 8px 24px rgba(67,55,140,0.1);">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;"><span style="font-size:14px;font-weight:700;color:#1B1736;">Suw</span><span style="font-size:11px;color:rgba(27,23,54,0.5);font-weight:600;">Вода</span></div>
+                <div style="display:flex;align-items:baseline;gap:4px;margin-bottom:14px;"><span style="font-size:28px;font-weight:800;color:#1B1736;letter-spacing:-1px;">6</span><span style="font-size:13px;color:rgba(27,23,54,0.5);font-weight:500;">/ 8 käse</span></div>
+                <div style="display:flex;gap:4px;"><span style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#7C6CFF,#2BD9C4);"></span><span style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#7C6CFF,#2BD9C4);"></span><span style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#7C6CFF,#2BD9C4);"></span><span style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#7C6CFF,#2BD9C4);"></span><span style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#7C6CFF,#2BD9C4);"></span><span style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#7C6CFF,#2BD9C4);"></span><span style="flex:1;height:8px;border-radius:4px;background:rgba(27,23,54,0.1);"></span><span style="flex:1;height:8px;border-radius:4px;background:rgba(27,23,54,0.1);"></span></div>
+              </div>
+              <!-- fasting -->
+              <div style="border-radius:24px;padding:18px;background:rgba(255,255,255,0.55);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,0.7);box-shadow:0 8px 24px rgba(67,55,140,0.1);">
+                <div style="font-size:14px;font-weight:700;color:#1B1736;margin-bottom:12px;">Açlyk</div>
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <div style="position:relative;width:60px;height:60px;flex-shrink:0;">
+                    <svg viewBox="0 0 100 100" style="width:60px;height:60px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="43" fill="none" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="10"/><circle cx="50" cy="50" r="43" fill="none" stroke="#2BD9C4" stroke-width="10" stroke-linecap="round" stroke-dasharray="270.2" stroke-dashoffset="175.6"/></svg>
+                    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#1B1736;">16:8</div>
+                  </div>
+                  <div><div style="font-size:21px;font-weight:800;color:#1B1736;letter-spacing:-0.6px;line-height:1;">10:24</div><div style="font-size:11px;color:rgba(27,23,54,0.5);margin-top:3px;font-weight:600;">galdy</div></div>
+                </div>
+              </div>
+              <!-- weight -->
+              <div style="border-radius:24px;padding:18px;background:rgba(255,255,255,0.55);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,0.7);box-shadow:0 8px 24px rgba(67,55,140,0.1);">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;"><span style="font-size:14px;font-weight:700;color:#1B1736;">Agram</span><span style="font-size:11px;color:rgba(27,23,54,0.5);font-weight:600;">Вес</span></div>
+                <div style="display:flex;align-items:baseline;gap:4px;"><span style="font-size:28px;font-weight:800;color:#1B1736;letter-spacing:-1px;">72,4</span><span style="font-size:13px;color:rgba(27,23,54,0.5);font-weight:500;">kg</span></div>
+                <svg viewBox="0 0 130 32" style="width:100%;height:32px;margin-top:8px;"><polyline points="2,22 23,18 44,24 65,15 86,18 107,10 128,13" fill="none" stroke="#7C6CFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="128" cy="13" r="3.4" fill="#2BD9C4"/></svg>
+                <div style="font-size:11px;color:rgba(27,23,54,0.5);margin-top:5px;font-weight:600;">−0,6 kg · 7 gün</div>
+              </div>
+              <!-- calories -->
+              <div style="border-radius:24px;padding:18px;background:rgba(255,255,255,0.55);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,0.7);box-shadow:0 8px 24px rgba(67,55,140,0.1);">
+                <div style="font-size:14px;font-weight:700;color:#1B1736;margin-bottom:12px;">Kaloriýa</div>
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <div style="position:relative;width:60px;height:60px;flex-shrink:0;">
+                    <svg viewBox="0 0 100 100" style="width:60px;height:60px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="43" fill="none" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="10"/><circle cx="50" cy="50" r="43" fill="none" stroke="#7C6CFF" stroke-width="10" stroke-linecap="round" stroke-dasharray="270.2" stroke-dashoffset="173"/></svg>
+                  </div>
+                  <div><div style="font-size:21px;font-weight:800;color:#1B1736;letter-spacing:-0.6px;line-height:1;">1 280</div><div style="font-size:11px;color:rgba(27,23,54,0.5);margin-top:3px;font-weight:600;">galdy · 2 000</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="position:absolute;left:0;right:0;bottom:0;height:88px;background:rgba(255,255,255,0.55);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-top:1px solid rgba(255,255,255,0.6);display:flex;align-items:flex-start;justify-content:space-around;padding:12px 8px 0;z-index:30;">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7C6CFF" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.6" fill="#7C6CFF"/></svg><span style="font-size:10px;font-weight:700;color:#7C6CFF;">Şu gün</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(27,23,54,0.4)" stroke-width="2" stroke-linecap="round"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9 4v3M12 3v4M15 4v3"/></svg><span style="font-size:10px;font-weight:600;color:rgba(27,23,54,0.4);">Iýmit</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(27,23,54,0.4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9 2h6"/></svg><span style="font-size:10px;font-weight:600;color:rgba(27,23,54,0.4);">Açlyk</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(27,23,54,0.4)" stroke-width="2" stroke-linecap="round"><path d="M5 19V11M12 19V5M19 19v-6"/></svg><span style="font-size:10px;font-weight:600;color:rgba(27,23,54,0.4);">Statistika</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(27,23,54,0.4)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg><span style="font-size:10px;font-weight:600;color:rgba(27,23,54,0.4);">Profil</span></div>
+          </div>
+          <div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:99px;background:rgba(27,23,54,0.25);z-index:40;"></div>
+        </div>
+      </div>
+
+      <!-- ----- D · DARK ----- -->
+      <div style="display:flex;flex-direction:column;align-items:center;gap:14px;">
+        <span style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);">Garaňky · Dark</span>
+        <div style="width:372px;height:806px;border-radius:54px;overflow:hidden;position:relative;background:radial-gradient(120% 75% at 0% 0%,rgba(124,108,255,0.5) 0%,rgba(124,108,255,0) 52%),radial-gradient(105% 65% at 100% 4%,rgba(43,217,196,0.42) 0%,rgba(43,217,196,0) 55%),radial-gradient(95% 62% at 88% 102%,rgba(214,92,150,0.4) 0%,rgba(214,92,150,0) 52%),#0B0A1A;box-shadow:0 0 0 11px #050410,0 0 0 13px #2a2740,0 50px 90px rgba(0,0,0,0.55);font-family:'Manrope',sans-serif;">
+          <div style="position:absolute;top:13px;left:50%;transform:translateX(-50%);width:112px;height:34px;border-radius:20px;background:#000;z-index:40;"></div>
+          <div style="position:absolute;top:0;left:0;right:0;height:54px;display:flex;align-items:center;justify-content:space-between;padding:18px 30px 0;z-index:30;">
+            <span style="font-weight:700;font-size:16px;color:#EDEBFF;">9:41</span>
+            <span style="display:flex;gap:7px;align-items:center;">
+              <svg width="18" height="11" viewBox="0 0 18 11"><rect x="0" y="7" width="3" height="4" rx="0.6" fill="#EDEBFF"/><rect x="4.5" y="4.8" width="3" height="6.2" rx="0.6" fill="#EDEBFF"/><rect x="9" y="2.6" width="3" height="8.4" rx="0.6" fill="#EDEBFF"/><rect x="13.5" y="0" width="3" height="11" rx="0.6" fill="#EDEBFF"/></svg>
+              <svg width="16" height="11" viewBox="0 0 16 11"><path d="M8 2.7c2.1 0 4 .8 5.4 2.2l1-1A9 9 0 0 0 8 1a9 9 0 0 0-6.4 2.9l1 1A7.6 7.6 0 0 1 8 2.7Z" fill="#EDEBFF"/><path d="M8 6c1.2 0 2.3.5 3.1 1.3l1-1A6 6 0 0 0 8 4.6 6 6 0 0 0 3.9 6.3l1 1A4.4 4.4 0 0 1 8 6Z" fill="#EDEBFF"/><circle cx="8" cy="9.4" r="1.4" fill="#EDEBFF"/></svg>
+              <svg width="25" height="12" viewBox="0 0 25 12"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="#EDEBFF" stroke-opacity="0.4" fill="none"/><rect x="2" y="2" width="16" height="8" rx="1.6" fill="#EDEBFF"/><path d="M23 4v4c.7-.3 1.2-1 1.2-2S23.7 4.3 23 4Z" fill="#EDEBFF" fill-opacity="0.45"/></svg>
+            </span>
+          </div>
+          <div class="sb-hide" style="position:absolute;inset:0;overflow:auto;padding:64px 18px 104px;">
+            <div style="margin-bottom:22px;">
+              <div style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#9C8BFF;margin-bottom:6px;">15 Iýun, Duşenbe</div>
+              <div style="font-size:30px;font-weight:800;letter-spacing:-0.8px;color:#EDEBFF;line-height:1.05;">Ertiriňiz haýyrly</div>
+              <div style="font-size:14px;color:rgba(237,235,255,0.55);margin-top:3px;font-weight:500;">Доброе утро · Aýgül</div>
+            </div>
+            <div style="position:relative;border-radius:28px;padding:26px 22px;margin-bottom:14px;background:rgba(255,255,255,0.07);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,0.14);box-shadow:0 10px 30px rgba(0,0,0,0.3);display:flex;flex-direction:column;align-items:center;">
+              <div style="position:relative;width:178px;height:178px;">
+                <svg viewBox="0 0 100 100" style="width:178px;height:178px;transform:rotate(-90deg);"><defs><linearGradient id="dd-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9C8BFF"/><stop offset="1" stop-color="#43E0CC"/></linearGradient></defs><circle cx="50" cy="50" r="43" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="9"/><circle cx="50" cy="50" r="43" fill="none" stroke="url(#dd-grad)" stroke-width="9" stroke-linecap="round" stroke-dasharray="270.2" stroke-dashoffset="59.4"/></svg>
+                <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+                  <div style="font-size:42px;font-weight:800;letter-spacing:-1.8px;color:#EDEBFF;line-height:1;white-space:nowrap;">7 842</div>
+                  <div style="font-size:12px;color:rgba(237,235,255,0.5);margin-top:4px;font-weight:600;letter-spacing:0.5px;">ÄDIMLER</div>
+                </div>
+              </div>
+              <div style="display:flex;gap:34px;margin-top:20px;">
+                <div style="text-align:center;"><div style="font-size:18px;font-weight:700;color:#EDEBFF;">10 000</div><div style="font-size:11px;color:rgba(237,235,255,0.5);margin-top:2px;font-weight:600;">Maksat</div></div>
+                <div style="width:1px;background:rgba(255,255,255,0.14);"></div>
+                <div style="text-align:center;"><div style="font-size:18px;font-weight:700;color:#EDEBFF;">5,2</div><div style="font-size:11px;color:rgba(237,235,255,0.5);margin-top:2px;font-weight:600;">km</div></div>
+                <div style="width:1px;background:rgba(255,255,255,0.14);"></div>
+                <div style="text-align:center;"><div style="font-size:18px;font-weight:700;color:#EDEBFF;">312</div><div style="font-size:11px;color:rgba(237,235,255,0.5);margin-top:2px;font-weight:600;">kkal</div></div>
+              </div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+              <div style="border-radius:24px;padding:18px;background:rgba(255,255,255,0.07);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,0.14);">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;"><span style="font-size:14px;font-weight:700;color:#EDEBFF;">Suw</span><span style="font-size:11px;color:rgba(237,235,255,0.5);font-weight:600;">Вода</span></div>
+                <div style="display:flex;align-items:baseline;gap:4px;margin-bottom:14px;"><span style="font-size:28px;font-weight:800;color:#EDEBFF;letter-spacing:-1px;">6</span><span style="font-size:13px;color:rgba(237,235,255,0.5);font-weight:500;">/ 8 käse</span></div>
+                <div style="display:flex;gap:4px;"><span style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#9C8BFF,#43E0CC);"></span><span style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#9C8BFF,#43E0CC);"></span><span style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#9C8BFF,#43E0CC);"></span><span style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#9C8BFF,#43E0CC);"></span><span style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#9C8BFF,#43E0CC);"></span><span style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#9C8BFF,#43E0CC);"></span><span style="flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,0.1);"></span><span style="flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,0.1);"></span></div>
+              </div>
+              <div style="border-radius:24px;padding:18px;background:rgba(255,255,255,0.07);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,0.14);">
+                <div style="font-size:14px;font-weight:700;color:#EDEBFF;margin-bottom:12px;">Açlyk</div>
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <div style="position:relative;width:60px;height:60px;flex-shrink:0;">
+                    <svg viewBox="0 0 100 100" style="width:60px;height:60px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="43" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="10"/><circle cx="50" cy="50" r="43" fill="none" stroke="#43E0CC" stroke-width="10" stroke-linecap="round" stroke-dasharray="270.2" stroke-dashoffset="175.6"/></svg>
+                    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#EDEBFF;">16:8</div>
+                  </div>
+                  <div><div style="font-size:21px;font-weight:800;color:#EDEBFF;letter-spacing:-0.6px;line-height:1;">10:24</div><div style="font-size:11px;color:rgba(237,235,255,0.5);margin-top:3px;font-weight:600;">galdy</div></div>
+                </div>
+              </div>
+              <div style="border-radius:24px;padding:18px;background:rgba(255,255,255,0.07);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,0.14);">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;"><span style="font-size:14px;font-weight:700;color:#EDEBFF;">Agram</span><span style="font-size:11px;color:rgba(237,235,255,0.5);font-weight:600;">Вес</span></div>
+                <div style="display:flex;align-items:baseline;gap:4px;"><span style="font-size:28px;font-weight:800;color:#EDEBFF;letter-spacing:-1px;">72,4</span><span style="font-size:13px;color:rgba(237,235,255,0.5);font-weight:500;">kg</span></div>
+                <svg viewBox="0 0 130 32" style="width:100%;height:32px;margin-top:8px;"><polyline points="2,22 23,18 44,24 65,15 86,18 107,10 128,13" fill="none" stroke="#9C8BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="128" cy="13" r="3.4" fill="#43E0CC"/></svg>
+                <div style="font-size:11px;color:rgba(237,235,255,0.5);margin-top:5px;font-weight:600;">−0,6 kg · 7 gün</div>
+              </div>
+              <div style="border-radius:24px;padding:18px;background:rgba(255,255,255,0.07);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,0.14);">
+                <div style="font-size:14px;font-weight:700;color:#EDEBFF;margin-bottom:12px;">Kaloriýa</div>
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <div style="position:relative;width:60px;height:60px;flex-shrink:0;">
+                    <svg viewBox="0 0 100 100" style="width:60px;height:60px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="43" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="10"/><circle cx="50" cy="50" r="43" fill="none" stroke="#9C8BFF" stroke-width="10" stroke-linecap="round" stroke-dasharray="270.2" stroke-dashoffset="173"/></svg>
+                  </div>
+                  <div><div style="font-size:21px;font-weight:800;color:#EDEBFF;letter-spacing:-0.6px;line-height:1;">1 280</div><div style="font-size:11px;color:rgba(237,235,255,0.5);margin-top:3px;font-weight:600;">galdy · 2 000</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="position:absolute;left:0;right:0;bottom:0;height:88px;background:rgba(11,10,26,0.55);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-top:1px solid rgba(255,255,255,0.1);display:flex;align-items:flex-start;justify-content:space-around;padding:12px 8px 0;z-index:30;">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9C8BFF" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.6" fill="#9C8BFF"/></svg><span style="font-size:10px;font-weight:700;color:#9C8BFF;">Şu gün</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(237,235,255,0.4)" stroke-width="2" stroke-linecap="round"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9 4v3M12 3v4M15 4v3"/></svg><span style="font-size:10px;font-weight:600;color:rgba(237,235,255,0.4);">Iýmit</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(237,235,255,0.4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9 2h6"/></svg><span style="font-size:10px;font-weight:600;color:rgba(237,235,255,0.4);">Açlyk</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(237,235,255,0.4)" stroke-width="2" stroke-linecap="round"><path d="M5 19V11M12 19V5M19 19v-6"/></svg><span style="font-size:10px;font-weight:600;color:rgba(237,235,255,0.4);">Statistika</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(237,235,255,0.4)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg><span style="font-size:10px;font-weight:600;color:rgba(237,235,255,0.4);">Profil</span></div>
+          </div>
+          <div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:99px;background:rgba(237,235,255,0.4);z-index:40;"></div>
+        </div>
+      </div>
+
+      <!-- ----- D · BRAND STRIP ----- -->
+      <div style="display:flex;flex-direction:column;gap:28px;padding-top:30px;">
+        <div>
+          <div style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:14px;">App icon</div>
+          <div style="width:104px;height:104px;border-radius:24px;background:linear-gradient(150deg,#0B0A1A,#211B45);box-shadow:0 14px 30px rgba(0,0,0,0.4);display:flex;align-items:center;justify-content:center;">
+            <svg viewBox="0 0 100 100" style="width:64px;height:64px;transform:rotate(-90deg);"><defs><linearGradient id="di-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9C8BFF"/><stop offset="1" stop-color="#43E0CC"/></linearGradient></defs><circle cx="50" cy="50" r="38" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="13"/><circle cx="50" cy="50" r="38" fill="none" stroke="url(#di-grad)" stroke-width="13" stroke-linecap="round" stroke-dasharray="238.8" stroke-dashoffset="66"/></svg>
+          </div>
+          <div style="font-size:14px;color:rgba(255,255,255,0.85);margin-top:10px;">Gradient ring on midnight</div>
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:14px;">Paýlaşma karty · Share</div>
+          <div style="width:268px;border-radius:28px;overflow:hidden;background:linear-gradient(160deg,#1A1340 0%,#0B0A1A 100%);box-shadow:0 18px 40px rgba(0,0,0,0.45);padding:26px;position:relative;">
+            <div style="position:absolute;top:-30px;right:-30px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,rgba(124,108,255,0.5),transparent 70%);"></div>
+            <div style="font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:rgba(237,235,255,0.55);position:relative;">15 Iýun · Ädimler</div>
+            <div style="position:relative;width:124px;height:124px;margin:18px auto 0;">
+              <svg viewBox="0 0 100 100" style="width:124px;height:124px;transform:rotate(-90deg);"><defs><linearGradient id="ds-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9C8BFF"/><stop offset="1" stop-color="#43E0CC"/></linearGradient></defs><circle cx="50" cy="50" r="42" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="10"/><circle cx="50" cy="50" r="42" fill="none" stroke="url(#ds-grad)" stroke-width="10" stroke-linecap="round" stroke-dasharray="263.9" stroke-dashoffset="58"/></svg>
+              <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;"><div style="font-size:30px;font-weight:800;color:#EDEBFF;line-height:1;letter-spacing:-1px;">7 842</div><div style="font-size:10px;color:rgba(237,235,255,0.5);font-weight:600;margin-top:3px;">78%</div></div>
+            </div>
+            <div style="text-align:center;font-size:14px;color:rgba(237,235,255,0.7);margin-top:16px;position:relative;">10 000 ädim maksadyň 78%-i</div>
+            <div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;position:relative;">
+              <svg viewBox="0 0 100 100" style="width:18px;height:18px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="40" fill="none" stroke="url(#ds-grad)" stroke-width="16" stroke-dasharray="251.3" stroke-dashoffset="70" stroke-linecap="round"/></svg>
+              <span style="font-size:14px;font-weight:700;background:linear-gradient(90deg,#9C8BFF,#43E0CC);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;">Saglykly ädim</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================= -->
+  <!-- DIRECTION E — NEO-BRUTALIST GRID                               -->
+  <!-- ============================================================= -->
+  <section data-screen-label="Direction E" style="max-width:1180px;margin:64px auto 16px;">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:28px;">
+      <div>
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:8px;">
+          <span style="font-family:'Archivo',sans-serif;font-size:13px;font-weight:800;color:#fff;background:#1F3DFF;border-radius:6px;padding:5px 14px;letter-spacing:0.5px;">DIRECTION E</span>
+          <h2 style="font-family:'Archivo',sans-serif;font-weight:900;font-size:30px;margin:0;letter-spacing:-0.8px;text-transform:uppercase;">Neo-Brutalist · Grid</h2>
+        </div>
+        <p style="margin:0;font-size:15px;color:rgba(255,255,255,0.72);max-width:60ch;">Paper, hard black rules, a single electric cobalt. Heavy Archivo display numbers, Space Mono labels, offset shadows. Loud structure, quiet color — data you can read across the room.</p>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <span style="width:26px;height:26px;border-radius:6px;background:#F1F0EA;box-shadow:inset 0 0 0 1px rgba(0,0,0,0.12);"></span>
+        <span style="width:26px;height:26px;border-radius:6px;background:#111111;"></span>
+        <span style="width:26px;height:26px;border-radius:6px;background:#1F3DFF;"></span>
+        <span style="width:26px;height:26px;border-radius:6px;background:#0C0C0C;"></span>
+        <span style="font-size:12px;color:rgba(255,255,255,0.6);margin-left:6px;font-family:'Space Mono',monospace;">Archivo + Space Mono</span>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:40px;align-items:flex-start;flex-wrap:wrap;">
+
+      <!-- ----- E · LIGHT ----- -->
+      <div style="display:flex;flex-direction:column;align-items:center;gap:14px;">
+        <span style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);">Açyk · Light</span>
+        <div style="width:372px;height:806px;border-radius:54px;overflow:hidden;position:relative;background:#F1F0EA;box-shadow:0 0 0 11px #14110d,0 0 0 13px #2a2620,0 50px 90px rgba(0,0,0,0.4);font-family:'Archivo',sans-serif;">
+          <div style="position:absolute;top:13px;left:50%;transform:translateX(-50%);width:112px;height:34px;border-radius:20px;background:#000;z-index:40;"></div>
+          <div style="position:absolute;top:0;left:0;right:0;height:54px;display:flex;align-items:center;justify-content:space-between;padding:18px 30px 0;z-index:30;">
+            <span style="font-weight:800;font-size:16px;color:#111;">9:41</span>
+            <span style="display:flex;gap:7px;align-items:center;">
+              <svg width="18" height="11" viewBox="0 0 18 11"><rect x="0" y="7" width="3" height="4" rx="0.6" fill="#111"/><rect x="4.5" y="4.8" width="3" height="6.2" rx="0.6" fill="#111"/><rect x="9" y="2.6" width="3" height="8.4" rx="0.6" fill="#111"/><rect x="13.5" y="0" width="3" height="11" rx="0.6" fill="#111"/></svg>
+              <svg width="16" height="11" viewBox="0 0 16 11"><path d="M8 2.7c2.1 0 4 .8 5.4 2.2l1-1A9 9 0 0 0 8 1a9 9 0 0 0-6.4 2.9l1 1A7.6 7.6 0 0 1 8 2.7Z" fill="#111"/><path d="M8 6c1.2 0 2.3.5 3.1 1.3l1-1A6 6 0 0 0 8 4.6 6 6 0 0 0 3.9 6.3l1 1A4.4 4.4 0 0 1 8 6Z" fill="#111"/><circle cx="8" cy="9.4" r="1.4" fill="#111"/></svg>
+              <svg width="25" height="12" viewBox="0 0 25 12"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="#111" stroke-opacity="0.4" fill="none"/><rect x="2" y="2" width="16" height="8" rx="1.6" fill="#111"/><path d="M23 4v4c.7-.3 1.2-1 1.2-2S23.7 4.3 23 4Z" fill="#111" fill-opacity="0.45"/></svg>
+            </span>
+          </div>
+          <div class="sb-hide" style="position:absolute;inset:0;overflow:auto;padding:62px 18px 104px;">
+            <div style="border-bottom:2px solid #111;padding-bottom:14px;margin-bottom:18px;">
+              <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#1F3DFF;margin-bottom:4px;">15.06 — DUŞENBE</div>
+              <div style="font-size:32px;font-weight:900;letter-spacing:-1px;text-transform:uppercase;color:#111;line-height:0.98;">ŞU GÜN</div>
+              <div style="font-family:'Space Mono',monospace;font-size:12px;color:#555;margin-top:5px;">AÝGÜL · СЕГОДНЯ</div>
+            </div>
+            <!-- steps hero -->
+            <div style="border:2px solid #111;border-radius:12px;background:#fff;box-shadow:5px 5px 0 #111;padding:20px;margin-bottom:14px;">
+              <div style="display:flex;align-items:center;gap:18px;">
+                <div style="position:relative;width:108px;height:108px;flex-shrink:0;">
+                  <svg viewBox="0 0 100 100" style="width:108px;height:108px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="43" fill="none" stroke="#E2E1D8" stroke-width="11"/><circle cx="50" cy="50" r="43" fill="none" stroke="#1F3DFF" stroke-width="11" stroke-dasharray="270.2" stroke-dashoffset="59.4"/></svg>
+                  <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Space Mono',monospace;font-size:18px;font-weight:700;color:#111;">78%</div>
+                </div>
+                <div>
+                  <div style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#555;">ÄDIMLER</div>
+                  <div style="font-size:46px;font-weight:900;letter-spacing:-2px;color:#111;line-height:0.95;white-space:nowrap;">7 842</div>
+                  <div style="font-family:'Space Mono',monospace;font-size:12px;color:#1F3DFF;font-weight:700;margin-top:2px;">/ 10 000</div>
+                </div>
+              </div>
+              <div style="display:flex;border-top:2px solid #111;margin-top:16px;padding-top:14px;">
+                <div style="flex:1;"><div style="font-size:20px;font-weight:800;color:#111;letter-spacing:-0.5px;">5,2</div><div style="font-family:'Space Mono',monospace;font-size:10px;color:#555;text-transform:uppercase;">KM</div></div>
+                <div style="flex:1;border-left:2px solid #111;padding-left:14px;"><div style="font-size:20px;font-weight:800;color:#111;letter-spacing:-0.5px;">312</div><div style="font-family:'Space Mono',monospace;font-size:10px;color:#555;text-transform:uppercase;">KKAL</div></div>
+              </div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+              <!-- water -->
+              <div style="border:2px solid #111;border-radius:12px;background:#fff;box-shadow:4px 4px 0 #111;padding:16px;">
+                <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;color:#111;margin-bottom:12px;">SUW</div>
+                <div style="display:flex;align-items:baseline;gap:4px;margin-bottom:12px;"><span style="font-size:30px;font-weight:900;color:#111;letter-spacing:-1px;">6</span><span style="font-family:'Space Mono',monospace;font-size:12px;color:#555;">/ 8</span></div>
+                <div style="display:flex;gap:3px;"><span style="flex:1;height:14px;border:1.5px solid #111;border-radius:2px;background:#1F3DFF;"></span><span style="flex:1;height:14px;border:1.5px solid #111;border-radius:2px;background:#1F3DFF;"></span><span style="flex:1;height:14px;border:1.5px solid #111;border-radius:2px;background:#1F3DFF;"></span><span style="flex:1;height:14px;border:1.5px solid #111;border-radius:2px;background:#1F3DFF;"></span><span style="flex:1;height:14px;border:1.5px solid #111;border-radius:2px;background:#1F3DFF;"></span><span style="flex:1;height:14px;border:1.5px solid #111;border-radius:2px;background:#1F3DFF;"></span><span style="flex:1;height:14px;border:1.5px solid #111;border-radius:2px;background:#fff;"></span><span style="flex:1;height:14px;border:1.5px solid #111;border-radius:2px;background:#fff;"></span></div>
+              </div>
+              <!-- fasting -->
+              <div style="border:2px solid #111;border-radius:12px;background:#fff;box-shadow:4px 4px 0 #111;padding:16px;">
+                <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;color:#111;margin-bottom:10px;">AÇLYK</div>
+                <div style="display:flex;align-items:center;gap:10px;">
+                  <div style="position:relative;width:54px;height:54px;flex-shrink:0;">
+                    <svg viewBox="0 0 100 100" style="width:54px;height:54px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="43" fill="none" stroke="#E2E1D8" stroke-width="13"/><circle cx="50" cy="50" r="43" fill="none" stroke="#1F3DFF" stroke-width="13" stroke-dasharray="270.2" stroke-dashoffset="175.6"/></svg>
+                    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Space Mono',monospace;font-size:10px;font-weight:700;color:#111;">16:8</div>
+                  </div>
+                  <div><div style="font-size:22px;font-weight:900;color:#111;letter-spacing:-0.8px;line-height:1;">10:24</div><div style="font-family:'Space Mono',monospace;font-size:10px;color:#555;text-transform:uppercase;margin-top:2px;">GALDY</div></div>
+                </div>
+              </div>
+              <!-- weight -->
+              <div style="border:2px solid #111;border-radius:12px;background:#fff;box-shadow:4px 4px 0 #111;padding:16px;">
+                <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;color:#111;margin-bottom:8px;">AGRAM</div>
+                <div style="display:flex;align-items:baseline;gap:4px;"><span style="font-size:30px;font-weight:900;color:#111;letter-spacing:-1px;">72,4</span><span style="font-family:'Space Mono',monospace;font-size:12px;color:#555;">KG</span></div>
+                <svg viewBox="0 0 130 30" style="width:100%;height:30px;margin-top:8px;"><polyline points="2,21 23,17 44,23 65,14 86,17 107,9 128,12" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"/><rect x="125" y="9" width="6" height="6" fill="#1F3DFF"/></svg>
+                <div style="font-family:'Space Mono',monospace;font-size:10px;color:#1F3DFF;font-weight:700;margin-top:5px;">−0,6 KG / 7 GÜN</div>
+              </div>
+              <!-- calories -->
+              <div style="border:2px solid #111;border-radius:12px;background:#fff;box-shadow:4px 4px 0 #111;padding:16px;">
+                <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;color:#111;margin-bottom:10px;">KALORIÝA</div>
+                <div style="display:flex;align-items:center;gap:10px;">
+                  <div style="position:relative;width:54px;height:54px;flex-shrink:0;">
+                    <svg viewBox="0 0 100 100" style="width:54px;height:54px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="43" fill="none" stroke="#E2E1D8" stroke-width="13"/><circle cx="50" cy="50" r="43" fill="none" stroke="#1F3DFF" stroke-width="13" stroke-dasharray="270.2" stroke-dashoffset="173"/></svg>
+                  </div>
+                  <div><div style="font-size:22px;font-weight:900;color:#111;letter-spacing:-0.8px;line-height:1;">1 280</div><div style="font-family:'Space Mono',monospace;font-size:10px;color:#555;text-transform:uppercase;margin-top:2px;">/ 2 000</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="position:absolute;left:0;right:0;bottom:0;height:88px;background:#F1F0EA;border-top:2px solid #111;display:flex;align-items:flex-start;justify-content:space-around;padding:12px 8px 0;z-index:30;">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F3DFF" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.6" fill="#1F3DFF"/></svg><span style="font-family:'Space Mono',monospace;font-size:9px;font-weight:700;color:#1F3DFF;">ŞU GÜN</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9 4v3M12 3v4M15 4v3"/></svg><span style="font-family:'Space Mono',monospace;font-size:9px;font-weight:700;color:#111;">IÝMIT</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9 2h6"/></svg><span style="font-family:'Space Mono',monospace;font-size:9px;font-weight:700;color:#111;">AÇLYK</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round"><path d="M5 19V11M12 19V5M19 19v-6"/></svg><span style="font-family:'Space Mono',monospace;font-size:9px;font-weight:700;color:#111;">STAT</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg><span style="font-family:'Space Mono',monospace;font-size:9px;font-weight:700;color:#111;">PROFIL</span></div>
+          </div>
+          <div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:99px;background:rgba(17,17,17,0.3);z-index:40;"></div>
+        </div>
+      </div>
+
+      <!-- ----- E · DARK ----- -->
+      <div style="display:flex;flex-direction:column;align-items:center;gap:14px;">
+        <span style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);">Garaňky · Dark</span>
+        <div style="width:372px;height:806px;border-radius:54px;overflow:hidden;position:relative;background:#0C0C0C;box-shadow:0 0 0 11px #050403,0 0 0 13px #2c2c2e,0 50px 90px rgba(0,0,0,0.5);font-family:'Archivo',sans-serif;">
+          <div style="position:absolute;top:13px;left:50%;transform:translateX(-50%);width:112px;height:34px;border-radius:20px;background:#000;z-index:40;"></div>
+          <div style="position:absolute;top:0;left:0;right:0;height:54px;display:flex;align-items:center;justify-content:space-between;padding:18px 30px 0;z-index:30;">
+            <span style="font-weight:800;font-size:16px;color:#F1F0EA;">9:41</span>
+            <span style="display:flex;gap:7px;align-items:center;">
+              <svg width="18" height="11" viewBox="0 0 18 11"><rect x="0" y="7" width="3" height="4" rx="0.6" fill="#F1F0EA"/><rect x="4.5" y="4.8" width="3" height="6.2" rx="0.6" fill="#F1F0EA"/><rect x="9" y="2.6" width="3" height="8.4" rx="0.6" fill="#F1F0EA"/><rect x="13.5" y="0" width="3" height="11" rx="0.6" fill="#F1F0EA"/></svg>
+              <svg width="16" height="11" viewBox="0 0 16 11"><path d="M8 2.7c2.1 0 4 .8 5.4 2.2l1-1A9 9 0 0 0 8 1a9 9 0 0 0-6.4 2.9l1 1A7.6 7.6 0 0 1 8 2.7Z" fill="#F1F0EA"/><path d="M8 6c1.2 0 2.3.5 3.1 1.3l1-1A6 6 0 0 0 8 4.6 6 6 0 0 0 3.9 6.3l1 1A4.4 4.4 0 0 1 8 6Z" fill="#F1F0EA"/><circle cx="8" cy="9.4" r="1.4" fill="#F1F0EA"/></svg>
+              <svg width="25" height="12" viewBox="0 0 25 12"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="#F1F0EA" stroke-opacity="0.4" fill="none"/><rect x="2" y="2" width="16" height="8" rx="1.6" fill="#F1F0EA"/><path d="M23 4v4c.7-.3 1.2-1 1.2-2S23.7 4.3 23 4Z" fill="#F1F0EA" fill-opacity="0.45"/></svg>
+            </span>
+          </div>
+          <div class="sb-hide" style="position:absolute;inset:0;overflow:auto;padding:62px 18px 104px;">
+            <div style="border-bottom:2px solid #2E2E2E;padding-bottom:14px;margin-bottom:18px;">
+              <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#6B82FF;margin-bottom:4px;">15.06 — DUŞENBE</div>
+              <div style="font-size:32px;font-weight:900;letter-spacing:-1px;text-transform:uppercase;color:#F1F0EA;line-height:0.98;">ŞU GÜN</div>
+              <div style="font-family:'Space Mono',monospace;font-size:12px;color:#888;margin-top:5px;">AÝGÜL · СЕГОДНЯ</div>
+            </div>
+            <div style="border:2px solid #6B82FF;border-radius:12px;background:#151515;box-shadow:5px 5px 0 rgba(107,130,255,0.3);padding:20px;margin-bottom:14px;">
+              <div style="display:flex;align-items:center;gap:18px;">
+                <div style="position:relative;width:108px;height:108px;flex-shrink:0;">
+                  <svg viewBox="0 0 100 100" style="width:108px;height:108px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="43" fill="none" stroke="#2A2A2A" stroke-width="11"/><circle cx="50" cy="50" r="43" fill="none" stroke="#6B82FF" stroke-width="11" stroke-dasharray="270.2" stroke-dashoffset="59.4"/></svg>
+                  <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Space Mono',monospace;font-size:18px;font-weight:700;color:#F1F0EA;">78%</div>
+                </div>
+                <div>
+                  <div style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#888;">ÄDIMLER</div>
+                  <div style="font-size:46px;font-weight:900;letter-spacing:-2px;color:#F1F0EA;line-height:0.95;white-space:nowrap;">7 842</div>
+                  <div style="font-family:'Space Mono',monospace;font-size:12px;color:#6B82FF;font-weight:700;margin-top:2px;">/ 10 000</div>
+                </div>
+              </div>
+              <div style="display:flex;border-top:2px solid #2A2A2A;margin-top:16px;padding-top:14px;">
+                <div style="flex:1;"><div style="font-size:20px;font-weight:800;color:#F1F0EA;letter-spacing:-0.5px;">5,2</div><div style="font-family:'Space Mono',monospace;font-size:10px;color:#888;text-transform:uppercase;">KM</div></div>
+                <div style="flex:1;border-left:2px solid #2A2A2A;padding-left:14px;"><div style="font-size:20px;font-weight:800;color:#F1F0EA;letter-spacing:-0.5px;">312</div><div style="font-family:'Space Mono',monospace;font-size:10px;color:#888;text-transform:uppercase;">KKAL</div></div>
+              </div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+              <div style="border:2px solid #2E2E2E;border-radius:12px;background:#151515;box-shadow:4px 4px 0 #000;padding:16px;">
+                <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;color:#F1F0EA;margin-bottom:12px;">SUW</div>
+                <div style="display:flex;align-items:baseline;gap:4px;margin-bottom:12px;"><span style="font-size:30px;font-weight:900;color:#F1F0EA;letter-spacing:-1px;">6</span><span style="font-family:'Space Mono',monospace;font-size:12px;color:#888;">/ 8</span></div>
+                <div style="display:flex;gap:3px;"><span style="flex:1;height:14px;border:1.5px solid #6B82FF;border-radius:2px;background:#6B82FF;"></span><span style="flex:1;height:14px;border:1.5px solid #6B82FF;border-radius:2px;background:#6B82FF;"></span><span style="flex:1;height:14px;border:1.5px solid #6B82FF;border-radius:2px;background:#6B82FF;"></span><span style="flex:1;height:14px;border:1.5px solid #6B82FF;border-radius:2px;background:#6B82FF;"></span><span style="flex:1;height:14px;border:1.5px solid #6B82FF;border-radius:2px;background:#6B82FF;"></span><span style="flex:1;height:14px;border:1.5px solid #6B82FF;border-radius:2px;background:#6B82FF;"></span><span style="flex:1;height:14px;border:1.5px solid #3A3A3A;border-radius:2px;background:transparent;"></span><span style="flex:1;height:14px;border:1.5px solid #3A3A3A;border-radius:2px;background:transparent;"></span></div>
+              </div>
+              <div style="border:2px solid #2E2E2E;border-radius:12px;background:#151515;box-shadow:4px 4px 0 #000;padding:16px;">
+                <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;color:#F1F0EA;margin-bottom:10px;">AÇLYK</div>
+                <div style="display:flex;align-items:center;gap:10px;">
+                  <div style="position:relative;width:54px;height:54px;flex-shrink:0;">
+                    <svg viewBox="0 0 100 100" style="width:54px;height:54px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="43" fill="none" stroke="#2A2A2A" stroke-width="13"/><circle cx="50" cy="50" r="43" fill="none" stroke="#6B82FF" stroke-width="13" stroke-dasharray="270.2" stroke-dashoffset="175.6"/></svg>
+                    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Space Mono',monospace;font-size:10px;font-weight:700;color:#F1F0EA;">16:8</div>
+                  </div>
+                  <div><div style="font-size:22px;font-weight:900;color:#F1F0EA;letter-spacing:-0.8px;line-height:1;">10:24</div><div style="font-family:'Space Mono',monospace;font-size:10px;color:#888;text-transform:uppercase;margin-top:2px;">GALDY</div></div>
+                </div>
+              </div>
+              <div style="border:2px solid #2E2E2E;border-radius:12px;background:#151515;box-shadow:4px 4px 0 #000;padding:16px;">
+                <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;color:#F1F0EA;margin-bottom:8px;">AGRAM</div>
+                <div style="display:flex;align-items:baseline;gap:4px;"><span style="font-size:30px;font-weight:900;color:#F1F0EA;letter-spacing:-1px;">72,4</span><span style="font-family:'Space Mono',monospace;font-size:12px;color:#888;">KG</span></div>
+                <svg viewBox="0 0 130 30" style="width:100%;height:30px;margin-top:8px;"><polyline points="2,21 23,17 44,23 65,14 86,17 107,9 128,12" fill="none" stroke="#F1F0EA" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"/><rect x="125" y="9" width="6" height="6" fill="#6B82FF"/></svg>
+                <div style="font-family:'Space Mono',monospace;font-size:10px;color:#6B82FF;font-weight:700;margin-top:5px;">−0,6 KG / 7 GÜN</div>
+              </div>
+              <div style="border:2px solid #2E2E2E;border-radius:12px;background:#151515;box-shadow:4px 4px 0 #000;padding:16px;">
+                <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;color:#F1F0EA;margin-bottom:10px;">KALORIÝA</div>
+                <div style="display:flex;align-items:center;gap:10px;">
+                  <div style="position:relative;width:54px;height:54px;flex-shrink:0;">
+                    <svg viewBox="0 0 100 100" style="width:54px;height:54px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="43" fill="none" stroke="#2A2A2A" stroke-width="13"/><circle cx="50" cy="50" r="43" fill="none" stroke="#6B82FF" stroke-width="13" stroke-dasharray="270.2" stroke-dashoffset="173"/></svg>
+                  </div>
+                  <div><div style="font-size:22px;font-weight:900;color:#F1F0EA;letter-spacing:-0.8px;line-height:1;">1 280</div><div style="font-family:'Space Mono',monospace;font-size:10px;color:#888;text-transform:uppercase;margin-top:2px;">/ 2 000</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="position:absolute;left:0;right:0;bottom:0;height:88px;background:#0C0C0C;border-top:2px solid #2E2E2E;display:flex;align-items:flex-start;justify-content:space-around;padding:12px 8px 0;z-index:30;">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6B82FF" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.6" fill="#6B82FF"/></svg><span style="font-family:'Space Mono',monospace;font-size:9px;font-weight:700;color:#6B82FF;">ŞU GÜN</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2.2" stroke-linecap="round"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9 4v3M12 3v4M15 4v3"/></svg><span style="font-family:'Space Mono',monospace;font-size:9px;font-weight:700;color:#999;">IÝMIT</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9 2h6"/></svg><span style="font-family:'Space Mono',monospace;font-size:9px;font-weight:700;color:#999;">AÇLYK</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2.2" stroke-linecap="round"><path d="M5 19V11M12 19V5M19 19v-6"/></svg><span style="font-family:'Space Mono',monospace;font-size:9px;font-weight:700;color:#999;">STAT</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg><span style="font-family:'Space Mono',monospace;font-size:9px;font-weight:700;color:#999;">PROFIL</span></div>
+          </div>
+          <div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:99px;background:rgba(241,240,234,0.4);z-index:40;"></div>
+        </div>
+      </div>
+
+      <!-- ----- E · BRAND STRIP ----- -->
+      <div style="display:flex;flex-direction:column;gap:28px;padding-top:30px;font-family:'Archivo',sans-serif;">
+        <div>
+          <div style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:14px;">App icon</div>
+          <div style="width:104px;height:104px;border-radius:24px;background:#1F3DFF;box-shadow:0 14px 30px rgba(0,0,0,0.35);display:flex;align-items:center;justify-content:center;">
+            <span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:54px;color:#F1F0EA;letter-spacing:-3px;line-height:1;">SÄ</span>
+          </div>
+          <div style="font-family:'Space Mono',monospace;font-size:13px;color:rgba(255,255,255,0.85);margin-top:10px;">Wordmark monogram</div>
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:14px;">Paýlaşma karty · Share</div>
+          <div style="width:268px;border-radius:14px;overflow:hidden;background:#F1F0EA;border:2px solid #111;box-shadow:7px 7px 0 #1F3DFF;padding:24px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #111;padding-bottom:12px;margin-bottom:14px;">
+              <span style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;text-transform:uppercase;color:#111;">15.06 · ÄDIMLER</span>
+              <span style="width:10px;height:10px;background:#1F3DFF;"></span>
+            </div>
+            <div style="font-size:58px;font-weight:900;letter-spacing:-3px;color:#111;line-height:0.9;">7 842</div>
+            <div style="font-family:'Space Mono',monospace;font-size:13px;color:#1F3DFF;font-weight:700;margin-top:8px;">78% / 10 000</div>
+            <div style="display:flex;height:12px;border:2px solid #111;border-radius:3px;margin-top:14px;overflow:hidden;"><span style="width:78%;background:#1F3DFF;"></span></div>
+            <div style="font-family:'Archivo',sans-serif;font-weight:900;font-size:16px;letter-spacing:-0.5px;text-transform:uppercase;color:#111;margin-top:16px;">Saglykly ädim</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================= -->
+  <!-- DIRECTION F — SOFT CLAY                                        -->
+  <!-- ============================================================= -->
+  <section data-screen-label="Direction F" style="max-width:1180px;margin:64px auto 16px;">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:28px;">
+      <div>
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:8px;">
+          <span style="font-family:'Quicksand',sans-serif;font-size:13px;font-weight:700;color:#3A3550;background:#C8BEF7;border-radius:999px;padding:5px 14px;letter-spacing:0.3px;">DIRECTION F</span>
+          <h2 style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:30px;margin:0;letter-spacing:-0.4px;">Soft · Clay</h2>
+        </div>
+        <p style="margin:0;font-size:15px;color:rgba(255,255,255,0.72);max-width:60ch;">Pillowy, tactile surfaces with soft double shadows and a friendly pastel trio — periwinkle, mint, peach. Rounded Quicksand type. Warm, approachable, calm wellness.</p>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <span style="width:26px;height:26px;border-radius:9px;background:#ECE9F5;box-shadow:inset 0 0 0 1px rgba(0,0,0,0.06);"></span>
+        <span style="width:26px;height:26px;border-radius:9px;background:#8B7FF0;"></span>
+        <span style="width:26px;height:26px;border-radius:9px;background:#5FD9B8;"></span>
+        <span style="width:26px;height:26px;border-radius:9px;background:#FFB59E;"></span>
+        <span style="font-size:12px;color:rgba(255,255,255,0.6);margin-left:6px;font-family:'Quicksand',sans-serif;font-weight:600;">Quicksand · pastel</span>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:40px;align-items:flex-start;flex-wrap:wrap;">
+
+      <!-- ----- F · LIGHT ----- -->
+      <div style="display:flex;flex-direction:column;align-items:center;gap:14px;">
+        <span style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);">Açyk · Light</span>
+        <div style="width:372px;height:806px;border-radius:54px;overflow:hidden;position:relative;background:#ECE9F5;box-shadow:0 0 0 11px #14110d,0 0 0 13px #2a2620,0 50px 90px rgba(0,0,0,0.4);font-family:'Quicksand',sans-serif;">
+          <div style="position:absolute;top:13px;left:50%;transform:translateX(-50%);width:112px;height:34px;border-radius:20px;background:#000;z-index:40;"></div>
+          <div style="position:absolute;top:0;left:0;right:0;height:54px;display:flex;align-items:center;justify-content:space-between;padding:18px 30px 0;z-index:30;">
+            <span style="font-weight:700;font-size:16px;color:#3A3550;">9:41</span>
+            <span style="display:flex;gap:7px;align-items:center;">
+              <svg width="18" height="11" viewBox="0 0 18 11"><rect x="0" y="7" width="3" height="4" rx="0.6" fill="#3A3550"/><rect x="4.5" y="4.8" width="3" height="6.2" rx="0.6" fill="#3A3550"/><rect x="9" y="2.6" width="3" height="8.4" rx="0.6" fill="#3A3550"/><rect x="13.5" y="0" width="3" height="11" rx="0.6" fill="#3A3550"/></svg>
+              <svg width="16" height="11" viewBox="0 0 16 11"><path d="M8 2.7c2.1 0 4 .8 5.4 2.2l1-1A9 9 0 0 0 8 1a9 9 0 0 0-6.4 2.9l1 1A7.6 7.6 0 0 1 8 2.7Z" fill="#3A3550"/><path d="M8 6c1.2 0 2.3.5 3.1 1.3l1-1A6 6 0 0 0 8 4.6 6 6 0 0 0 3.9 6.3l1 1A4.4 4.4 0 0 1 8 6Z" fill="#3A3550"/><circle cx="8" cy="9.4" r="1.4" fill="#3A3550"/></svg>
+              <svg width="25" height="12" viewBox="0 0 25 12"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="#3A3550" stroke-opacity="0.4" fill="none"/><rect x="2" y="2" width="16" height="8" rx="1.6" fill="#3A3550"/><path d="M23 4v4c.7-.3 1.2-1 1.2-2S23.7 4.3 23 4Z" fill="#3A3550" fill-opacity="0.45"/></svg>
+            </span>
+          </div>
+          <div class="sb-hide" style="position:absolute;inset:0;overflow:auto;padding:64px 20px 104px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:22px;">
+              <div>
+                <div style="font-size:25px;font-weight:700;color:#3A3550;letter-spacing:-0.4px;line-height:1.1;">Salam, Aýgül</div>
+                <div style="font-size:13px;color:rgba(58,53,80,0.55);margin-top:3px;font-weight:600;">15 Iýun · Привет</div>
+              </div>
+              <div style="width:46px;height:46px;border-radius:50%;background:#ECE9F5;box-shadow:5px 5px 11px rgba(155,140,205,0.4),-5px -5px 10px rgba(255,255,255,0.95);display:flex;align-items:center;justify-content:center;font-weight:700;color:#8B7FF0;font-size:18px;">A</div>
+            </div>
+            <!-- steps hero clay -->
+            <div style="background:#F4F2FB;border-radius:32px;padding:26px 22px;margin-bottom:16px;display:flex;flex-direction:column;align-items:center;box-shadow:9px 9px 22px rgba(155,140,205,0.32),-8px -8px 18px rgba(255,255,255,0.95);">
+              <div style="position:relative;width:180px;height:180px;">
+                <svg viewBox="0 0 100 100" style="width:180px;height:180px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="42" fill="none" stroke="#E1DCF0" stroke-width="13"/><circle cx="50" cy="50" r="42" fill="none" stroke="#8B7FF0" stroke-width="13" stroke-linecap="round" stroke-dasharray="263.9" stroke-dashoffset="58"/></svg>
+                <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+                  <div style="font-size:42px;font-weight:700;letter-spacing:-1.4px;color:#3A3550;line-height:1;white-space:nowrap;">7 842</div>
+                  <div style="font-size:12px;color:rgba(58,53,80,0.5);margin-top:4px;font-weight:600;">ädimler</div>
+                </div>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;margin-top:18px;background:#ECE9F5;border-radius:999px;padding:8px 18px;box-shadow:inset 3px 3px 7px rgba(155,140,205,0.35),inset -3px -3px 6px rgba(255,255,255,0.9);">
+                <span style="width:8px;height:8px;border-radius:50%;background:#8B7FF0;"></span>
+                <span style="font-size:13px;font-weight:700;color:#7165D8;">10 000 maksadyň 78%-i</span>
+              </div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <!-- water -->
+              <div style="background:#F4F2FB;border-radius:26px;padding:18px;box-shadow:7px 7px 16px rgba(155,140,205,0.28),-6px -6px 13px rgba(255,255,255,0.9);">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;"><span style="font-size:14px;font-weight:700;color:#3A3550;">Suw</span><span style="font-size:11px;color:rgba(58,53,80,0.5);font-weight:600;">Вода</span></div>
+                <div style="display:flex;align-items:baseline;gap:4px;margin-bottom:14px;"><span style="font-size:30px;font-weight:700;color:#3A3550;letter-spacing:-1px;">6</span><span style="font-size:13px;color:rgba(58,53,80,0.5);font-weight:600;">/ 8 käse</span></div>
+                <div style="display:flex;gap:5px;"><span style="flex:1;height:9px;border-radius:5px;background:#5FD9B8;"></span><span style="flex:1;height:9px;border-radius:5px;background:#5FD9B8;"></span><span style="flex:1;height:9px;border-radius:5px;background:#5FD9B8;"></span><span style="flex:1;height:9px;border-radius:5px;background:#5FD9B8;"></span><span style="flex:1;height:9px;border-radius:5px;background:#5FD9B8;"></span><span style="flex:1;height:9px;border-radius:5px;background:#5FD9B8;"></span><span style="flex:1;height:9px;border-radius:5px;background:#E1DCF0;"></span><span style="flex:1;height:9px;border-radius:5px;background:#E1DCF0;"></span></div>
+              </div>
+              <!-- fasting -->
+              <div style="background:#F4F2FB;border-radius:26px;padding:18px;box-shadow:7px 7px 16px rgba(155,140,205,0.28),-6px -6px 13px rgba(255,255,255,0.9);">
+                <div style="font-size:14px;font-weight:700;color:#3A3550;margin-bottom:12px;">Açlyk</div>
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <div style="position:relative;width:60px;height:60px;flex-shrink:0;">
+                    <svg viewBox="0 0 100 100" style="width:60px;height:60px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="42" fill="none" stroke="#F3DDD4" stroke-width="13"/><circle cx="50" cy="50" r="42" fill="none" stroke="#FFB59E" stroke-width="13" stroke-linecap="round" stroke-dasharray="263.9" stroke-dashoffset="171.5"/></svg>
+                    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#3A3550;">16:8</div>
+                  </div>
+                  <div><div style="font-size:21px;font-weight:700;color:#3A3550;letter-spacing:-0.4px;line-height:1;">10:24</div><div style="font-size:11px;color:rgba(58,53,80,0.5);margin-top:3px;font-weight:600;">galdy</div></div>
+                </div>
+              </div>
+              <!-- weight -->
+              <div style="background:#F4F2FB;border-radius:26px;padding:18px;box-shadow:7px 7px 16px rgba(155,140,205,0.28),-6px -6px 13px rgba(255,255,255,0.9);">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;"><span style="font-size:14px;font-weight:700;color:#3A3550;">Agram</span><span style="font-size:11px;color:rgba(58,53,80,0.5);font-weight:600;">Вес</span></div>
+                <div style="display:flex;align-items:baseline;gap:4px;"><span style="font-size:30px;font-weight:700;color:#3A3550;letter-spacing:-1px;">72,4</span><span style="font-size:13px;color:rgba(58,53,80,0.5);font-weight:600;">kg</span></div>
+                <svg viewBox="0 0 130 32" style="width:100%;height:32px;margin-top:8px;"><polyline points="2,22 23,18 44,24 65,15 86,18 107,10 128,13" fill="none" stroke="#5FD9B8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="128" cy="13" r="3.6" fill="#8B7FF0"/></svg>
+                <div style="font-size:11px;color:rgba(58,53,80,0.5);margin-top:5px;font-weight:600;">−0,6 kg · 7 gün</div>
+              </div>
+              <!-- calories -->
+              <div style="background:#F4F2FB;border-radius:26px;padding:18px;box-shadow:7px 7px 16px rgba(155,140,205,0.28),-6px -6px 13px rgba(255,255,255,0.9);">
+                <div style="font-size:14px;font-weight:700;color:#3A3550;margin-bottom:12px;">Kaloriýa</div>
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <div style="position:relative;width:60px;height:60px;flex-shrink:0;">
+                    <svg viewBox="0 0 100 100" style="width:60px;height:60px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="42" fill="none" stroke="#E1DCF0" stroke-width="13"/><circle cx="50" cy="50" r="42" fill="none" stroke="#8B7FF0" stroke-width="13" stroke-linecap="round" stroke-dasharray="263.9" stroke-dashoffset="169"/></svg>
+                  </div>
+                  <div><div style="font-size:21px;font-weight:700;color:#3A3550;letter-spacing:-0.4px;line-height:1;">1 280</div><div style="font-size:11px;color:rgba(58,53,80,0.5);margin-top:3px;font-weight:600;">galdy · 2 000</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="position:absolute;left:0;right:0;bottom:0;height:88px;background:#ECE9F5;display:flex;align-items:flex-start;justify-content:space-around;padding:13px 8px 0;z-index:30;box-shadow:0 -6px 16px rgba(155,140,205,0.18);">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><span style="width:42px;height:30px;border-radius:12px;background:#ECE9F5;box-shadow:inset 3px 3px 6px rgba(155,140,205,0.4),inset -3px -3px 6px rgba(255,255,255,0.95);display:flex;align-items:center;justify-content:center;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8B7FF0" stroke-width="2.1"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.6" fill="#8B7FF0"/></svg></span><span style="font-size:10px;font-weight:700;color:#8B7FF0;">Şu gün</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding-top:5px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(58,53,80,0.42)" stroke-width="2.1" stroke-linecap="round"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9 4v3M12 3v4M15 4v3"/></svg><span style="font-size:10px;font-weight:600;color:rgba(58,53,80,0.42);">Iýmit</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding-top:5px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(58,53,80,0.42)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9 2h6"/></svg><span style="font-size:10px;font-weight:600;color:rgba(58,53,80,0.42);">Açlyk</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding-top:5px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(58,53,80,0.42)" stroke-width="2.1" stroke-linecap="round"><path d="M5 19V11M12 19V5M19 19v-6"/></svg><span style="font-size:10px;font-weight:600;color:rgba(58,53,80,0.42);">Statistika</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding-top:5px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(58,53,80,0.42)" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg><span style="font-size:10px;font-weight:600;color:rgba(58,53,80,0.42);">Profil</span></div>
+          </div>
+          <div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:99px;background:rgba(58,53,80,0.22);z-index:40;"></div>
+        </div>
+      </div>
+
+      <!-- ----- F · DARK ----- -->
+      <div style="display:flex;flex-direction:column;align-items:center;gap:14px;">
+        <span style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);">Garaňky · Dark</span>
+        <div style="width:372px;height:806px;border-radius:54px;overflow:hidden;position:relative;background:#1B1828;box-shadow:0 0 0 11px #050403,0 0 0 13px #2c2a3a,0 50px 90px rgba(0,0,0,0.5);font-family:'Quicksand',sans-serif;">
+          <div style="position:absolute;top:13px;left:50%;transform:translateX(-50%);width:112px;height:34px;border-radius:20px;background:#000;z-index:40;"></div>
+          <div style="position:absolute;top:0;left:0;right:0;height:54px;display:flex;align-items:center;justify-content:space-between;padding:18px 30px 0;z-index:30;">
+            <span style="font-weight:700;font-size:16px;color:#EDEAF7;">9:41</span>
+            <span style="display:flex;gap:7px;align-items:center;">
+              <svg width="18" height="11" viewBox="0 0 18 11"><rect x="0" y="7" width="3" height="4" rx="0.6" fill="#EDEAF7"/><rect x="4.5" y="4.8" width="3" height="6.2" rx="0.6" fill="#EDEAF7"/><rect x="9" y="2.6" width="3" height="8.4" rx="0.6" fill="#EDEAF7"/><rect x="13.5" y="0" width="3" height="11" rx="0.6" fill="#EDEAF7"/></svg>
+              <svg width="16" height="11" viewBox="0 0 16 11"><path d="M8 2.7c2.1 0 4 .8 5.4 2.2l1-1A9 9 0 0 0 8 1a9 9 0 0 0-6.4 2.9l1 1A7.6 7.6 0 0 1 8 2.7Z" fill="#EDEAF7"/><path d="M8 6c1.2 0 2.3.5 3.1 1.3l1-1A6 6 0 0 0 8 4.6 6 6 0 0 0 3.9 6.3l1 1A4.4 4.4 0 0 1 8 6Z" fill="#EDEAF7"/><circle cx="8" cy="9.4" r="1.4" fill="#EDEAF7"/></svg>
+              <svg width="25" height="12" viewBox="0 0 25 12"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="#EDEAF7" stroke-opacity="0.4" fill="none"/><rect x="2" y="2" width="16" height="8" rx="1.6" fill="#EDEAF7"/><path d="M23 4v4c.7-.3 1.2-1 1.2-2S23.7 4.3 23 4Z" fill="#EDEAF7" fill-opacity="0.45"/></svg>
+            </span>
+          </div>
+          <div class="sb-hide" style="position:absolute;inset:0;overflow:auto;padding:64px 20px 104px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:22px;">
+              <div>
+                <div style="font-size:25px;font-weight:700;color:#EDEAF7;letter-spacing:-0.4px;line-height:1.1;">Salam, Aýgül</div>
+                <div style="font-size:13px;color:rgba(237,234,247,0.5);margin-top:3px;font-weight:600;">15 Iýun · Привет</div>
+              </div>
+              <div style="width:46px;height:46px;border-radius:50%;background:#221E33;box-shadow:5px 5px 11px rgba(0,0,0,0.5),-5px -5px 10px rgba(255,255,255,0.04);display:flex;align-items:center;justify-content:center;font-weight:700;color:#A79BFF;font-size:18px;">A</div>
+            </div>
+            <div style="background:#221E33;border-radius:32px;padding:26px 22px;margin-bottom:16px;display:flex;flex-direction:column;align-items:center;box-shadow:9px 9px 22px rgba(0,0,0,0.45),-7px -7px 16px rgba(255,255,255,0.04);">
+              <div style="position:relative;width:180px;height:180px;">
+                <svg viewBox="0 0 100 100" style="width:180px;height:180px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="42" fill="none" stroke="#322C49" stroke-width="13"/><circle cx="50" cy="50" r="42" fill="none" stroke="#A79BFF" stroke-width="13" stroke-linecap="round" stroke-dasharray="263.9" stroke-dashoffset="58"/></svg>
+                <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+                  <div style="font-size:42px;font-weight:700;letter-spacing:-1.4px;color:#EDEAF7;line-height:1;white-space:nowrap;">7 842</div>
+                  <div style="font-size:12px;color:rgba(237,234,247,0.5);margin-top:4px;font-weight:600;">ädimler</div>
+                </div>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;margin-top:18px;background:#1B1828;border-radius:999px;padding:8px 18px;box-shadow:inset 3px 3px 7px rgba(0,0,0,0.5),inset -3px -3px 6px rgba(255,255,255,0.04);">
+                <span style="width:8px;height:8px;border-radius:50%;background:#A79BFF;"></span>
+                <span style="font-size:13px;font-weight:700;color:#A79BFF;">10 000 maksadyň 78%-i</span>
+              </div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div style="background:#221E33;border-radius:26px;padding:18px;box-shadow:7px 7px 16px rgba(0,0,0,0.4),-6px -6px 13px rgba(255,255,255,0.035);">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;"><span style="font-size:14px;font-weight:700;color:#EDEAF7;">Suw</span><span style="font-size:11px;color:rgba(237,234,247,0.5);font-weight:600;">Вода</span></div>
+                <div style="display:flex;align-items:baseline;gap:4px;margin-bottom:14px;"><span style="font-size:30px;font-weight:700;color:#EDEAF7;letter-spacing:-1px;">6</span><span style="font-size:13px;color:rgba(237,234,247,0.5);font-weight:600;">/ 8 käse</span></div>
+                <div style="display:flex;gap:5px;"><span style="flex:1;height:9px;border-radius:5px;background:#6FE0C0;"></span><span style="flex:1;height:9px;border-radius:5px;background:#6FE0C0;"></span><span style="flex:1;height:9px;border-radius:5px;background:#6FE0C0;"></span><span style="flex:1;height:9px;border-radius:5px;background:#6FE0C0;"></span><span style="flex:1;height:9px;border-radius:5px;background:#6FE0C0;"></span><span style="flex:1;height:9px;border-radius:5px;background:#6FE0C0;"></span><span style="flex:1;height:9px;border-radius:5px;background:#322C49;"></span><span style="flex:1;height:9px;border-radius:5px;background:#322C49;"></span></div>
+              </div>
+              <div style="background:#221E33;border-radius:26px;padding:18px;box-shadow:7px 7px 16px rgba(0,0,0,0.4),-6px -6px 13px rgba(255,255,255,0.035);">
+                <div style="font-size:14px;font-weight:700;color:#EDEAF7;margin-bottom:12px;">Açlyk</div>
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <div style="position:relative;width:60px;height:60px;flex-shrink:0;">
+                    <svg viewBox="0 0 100 100" style="width:60px;height:60px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="42" fill="none" stroke="#3E3340" stroke-width="13"/><circle cx="50" cy="50" r="42" fill="none" stroke="#FFB59E" stroke-width="13" stroke-linecap="round" stroke-dasharray="263.9" stroke-dashoffset="171.5"/></svg>
+                    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#EDEAF7;">16:8</div>
+                  </div>
+                  <div><div style="font-size:21px;font-weight:700;color:#EDEAF7;letter-spacing:-0.4px;line-height:1;">10:24</div><div style="font-size:11px;color:rgba(237,234,247,0.5);margin-top:3px;font-weight:600;">galdy</div></div>
+                </div>
+              </div>
+              <div style="background:#221E33;border-radius:26px;padding:18px;box-shadow:7px 7px 16px rgba(0,0,0,0.4),-6px -6px 13px rgba(255,255,255,0.035);">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;"><span style="font-size:14px;font-weight:700;color:#EDEAF7;">Agram</span><span style="font-size:11px;color:rgba(237,234,247,0.5);font-weight:600;">Вес</span></div>
+                <div style="display:flex;align-items:baseline;gap:4px;"><span style="font-size:30px;font-weight:700;color:#EDEAF7;letter-spacing:-1px;">72,4</span><span style="font-size:13px;color:rgba(237,234,247,0.5);font-weight:600;">kg</span></div>
+                <svg viewBox="0 0 130 32" style="width:100%;height:32px;margin-top:8px;"><polyline points="2,22 23,18 44,24 65,15 86,18 107,10 128,13" fill="none" stroke="#6FE0C0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="128" cy="13" r="3.6" fill="#A79BFF"/></svg>
+                <div style="font-size:11px;color:rgba(237,234,247,0.5);margin-top:5px;font-weight:600;">−0,6 kg · 7 gün</div>
+              </div>
+              <div style="background:#221E33;border-radius:26px;padding:18px;box-shadow:7px 7px 16px rgba(0,0,0,0.4),-6px -6px 13px rgba(255,255,255,0.035);">
+                <div style="font-size:14px;font-weight:700;color:#EDEAF7;margin-bottom:12px;">Kaloriýa</div>
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <div style="position:relative;width:60px;height:60px;flex-shrink:0;">
+                    <svg viewBox="0 0 100 100" style="width:60px;height:60px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="42" fill="none" stroke="#322C49" stroke-width="13"/><circle cx="50" cy="50" r="42" fill="none" stroke="#A79BFF" stroke-width="13" stroke-linecap="round" stroke-dasharray="263.9" stroke-dashoffset="169"/></svg>
+                  </div>
+                  <div><div style="font-size:21px;font-weight:700;color:#EDEAF7;letter-spacing:-0.4px;line-height:1;">1 280</div><div style="font-size:11px;color:rgba(237,234,247,0.5);margin-top:3px;font-weight:600;">galdy · 2 000</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="position:absolute;left:0;right:0;bottom:0;height:88px;background:#1B1828;display:flex;align-items:flex-start;justify-content:space-around;padding:13px 8px 0;z-index:30;box-shadow:0 -6px 16px rgba(0,0,0,0.35);">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;"><span style="width:42px;height:30px;border-radius:12px;background:#1B1828;box-shadow:inset 3px 3px 6px rgba(0,0,0,0.55),inset -3px -3px 6px rgba(255,255,255,0.05);display:flex;align-items:center;justify-content:center;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A79BFF" stroke-width="2.1"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.6" fill="#A79BFF"/></svg></span><span style="font-size:10px;font-weight:700;color:#A79BFF;">Şu gün</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding-top:5px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(237,234,247,0.42)" stroke-width="2.1" stroke-linecap="round"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9 4v3M12 3v4M15 4v3"/></svg><span style="font-size:10px;font-weight:600;color:rgba(237,234,247,0.42);">Iýmit</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding-top:5px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(237,234,247,0.42)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9 2h6"/></svg><span style="font-size:10px;font-weight:600;color:rgba(237,234,247,0.42);">Açlyk</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding-top:5px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(237,234,247,0.42)" stroke-width="2.1" stroke-linecap="round"><path d="M5 19V11M12 19V5M19 19v-6"/></svg><span style="font-size:10px;font-weight:600;color:rgba(237,234,247,0.42);">Statistika</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding-top:5px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(237,234,247,0.42)" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg><span style="font-size:10px;font-weight:600;color:rgba(237,234,247,0.42);">Profil</span></div>
+          </div>
+          <div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:99px;background:rgba(237,234,247,0.38);z-index:40;"></div>
+        </div>
+      </div>
+
+      <!-- ----- F · BRAND STRIP ----- -->
+      <div style="display:flex;flex-direction:column;gap:28px;padding-top:30px;font-family:'Quicksand',sans-serif;">
+        <div>
+          <div style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:14px;">App icon</div>
+          <div style="width:104px;height:104px;border-radius:26px;background:#ECE9F5;box-shadow:0 14px 30px rgba(0,0,0,0.3),inset 4px 4px 9px rgba(255,255,255,0.9),inset -5px -5px 11px rgba(155,140,205,0.4);display:flex;align-items:center;justify-content:center;">
+            <svg viewBox="0 0 100 100" style="width:58px;height:58px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="38" fill="none" stroke="#DAD3EE" stroke-width="15"/><circle cx="50" cy="50" r="38" fill="none" stroke="#8B7FF0" stroke-width="15" stroke-linecap="round" stroke-dasharray="238.8" stroke-dashoffset="66"/></svg>
+          </div>
+          <div style="font-size:14px;font-weight:600;color:rgba(255,255,255,0.85);margin-top:10px;">Soft embossed ring</div>
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:14px;">Paýlaşma karty · Share</div>
+          <div style="width:268px;border-radius:30px;overflow:hidden;background:#F4F2FB;box-shadow:0 18px 40px rgba(0,0,0,0.3);padding:26px;">
+            <div style="font-size:13px;font-weight:700;color:rgba(58,53,80,0.55);margin-bottom:16px;">15 Iýun · Ädimler</div>
+            <div style="position:relative;width:128px;height:128px;margin:0 auto;">
+              <svg viewBox="0 0 100 100" style="width:128px;height:128px;transform:rotate(-90deg);"><circle cx="50" cy="50" r="42" fill="none" stroke="#E1DCF0" stroke-width="12"/><circle cx="50" cy="50" r="42" fill="none" stroke="#8B7FF0" stroke-width="12" stroke-linecap="round" stroke-dasharray="263.9" stroke-dashoffset="58"/></svg>
+              <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;"><div style="font-size:34px;font-weight:700;color:#3A3550;line-height:1;letter-spacing:-1px;">7 842</div><div style="font-size:11px;color:rgba(58,53,80,0.5);font-weight:600;margin-top:3px;">78%</div></div>
+            </div>
+            <div style="text-align:center;font-size:14px;font-weight:600;color:rgba(58,53,80,0.6);margin-top:16px;">10 000 maksadyň 78%-i</div>
+            <div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;">
+              <span style="width:22px;height:22px;border-radius:50%;background:#ECE9F5;box-shadow:inset 2px 2px 5px rgba(155,140,205,0.4),inset -2px -2px 4px rgba(255,255,255,0.9);display:flex;align-items:center;justify-content:center;"><span style="width:8px;height:8px;border-radius:50%;background:#8B7FF0;"></span></span>
+              <span style="font-size:14px;font-weight:700;color:#7165D8;">Saglykly ädim</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+</x-dc>
+</body>
+</html>
